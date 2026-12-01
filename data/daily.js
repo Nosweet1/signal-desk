@@ -1,74 +1,32 @@
 window.SIGNAL_DAILY = {
-  "date": "2026-11-30",
-  "generatedAt": "2026-11-30T00:04:17.743Z",
-  "headline": "主线：war / 就业 / 气候｜首条「Former colonel arrested…」",
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T00:07:13.688Z",
+  "headline": "主线：AI安全 / 芯片 / climate｜首条「T早报｜英伟达要求海外AI云服务商使用芯片位置…」",
   "items": [
     {
-      "id": "Rm9ybWVyIGNv",
-      "title": "Former colonel arrested for alleged atrocities during Guatemala’s civil war",
-      "url": "https://www.aljazeera.com/news/2026/11/29/former-colonel-arrested-for-alleged-atrocities-during-guatemalas-civil-war?traffic_source=rss",
-      "source": "半岛电视台",
-      "category": "order",
-      "score": 7.3,
-      "brief": "Human rights groups call Noack's arrest a step towards justice for hundreds of Ixil Maya genocide victims.",
-      "why": "本轮影响度最高的一档，命中「war」。",
-      "impact": [
-        "政策与监管口径：合规边界变了，商业模型跟着变"
-      ],
-      "horizon": "短期"
-    },
-    {
-      "id": "V2FyIG9mIHdv",
-      "title": "War of words: Israel’s ‘Jewish terrorism’ debate",
-      "url": "https://www.aljazeera.com/video/the-listening-post/2026/11/29/war-of-words-israels-jewish-terrorism-debate?traffic_source=rss",
-      "source": "半岛电视台",
-      "category": "order",
-      "score": 7.29,
-      "brief": "As Gaza fades from headlines, West Bank violence spikes - and Israeli media wrestle with the idea of ‘Jewish terrorism’.",
-      "why": "本轮影响度最高的一档，命中「war」。",
-      "impact": [
-        "政策与监管口径：合规边界变了，商业模型跟着变"
-      ],
-      "horizon": "短期"
-    },
-    {
-      "id": "6LCD56CU77ya",
-      "title": "调研：近八成居民退休收入不及预期 灵活就业者“重医疗、轻养老”",
-      "url": "https://www.caixin.com/2026-11-30/102509799.html",
+      "id": "VOaXqeaKpe-9",
+      "title": "T早报｜英伟达要求海外AI云服务商使用芯片位置验证工具；Anthropic因AI安全推迟下一代模型训练；中国台湾最大电信公司遭AI黑客攻击 4.6万笔个人资料泄露",
+      "url": "https://www.caixin.com/2026-12-01/102510263.html",
       "source": "财新",
       "category": "economy",
-      "score": 6.86,
-      "brief": "认知已经醒来，行动还没跟上，成为当前居民退休准备最突出的特征 【财新网】 中国居民理想收入水平与实际之间存在19.7个百分点的缺口，常常是具备养老储备观念，但缺乏实际行动。 清华大学经济管理学院联合同方全球人寿在11月26日发布的《2026中国居民退休准备指数调研报告》（下称《报告》）披露了上述信息。",
-      "why": "影响度靠前，命中「就业」。",
+      "score": 10.14,
+      "brief": "该工具于2025年推出，目前已覆盖超过10万块投入使用的数据中心GPU。 11月30日，中国台湾的电信公司中华电信公告称，黑客利用AI自动化攻击了中华电信的系统，约4.6万笔活动抽奖及赠奖资料疑似遭未授权存取。",
+      "why": "本轮影响度最高的一档，命中「AI安全、芯片」。",
       "impact": [
         "资本与就业：资金流向和用工需求会先动",
-        "量化信号：19.7个百分点、11月"
+        "量化信号：11月、30日"
       ],
       "horizon": "短期"
     },
     {
-      "id": "5aSq5bmz5rSL",
-      "title": "太平洋小岛国正经历怎样的气候“生存危机”｜亲历",
-      "url": "https://mini.caixin.com/2026-11-29/102509786.html",
-      "source": "财新",
-      "category": "economy",
-      "score": 6.8,
-      "brief": "“我们所期盼的气候正义，是让太平洋的所有家人能够过上有尊严的生活，过上本该属于每个人的简单快乐的生活，守住世世代代开拓建造的美丽家园，而不是被连根拔起” 【财新网】 “我们没有经历过超级厄尔尼诺，也不知道会发生什么，目前预测说可能会有很强的热带气旋。 ” 在土耳其安塔利亚气候大会（COP31）上，时常能看见有人在耳边别一朵鲜亮的花。",
-      "why": "影响度靠前，命中「气候」。",
-      "impact": [
-        "资本与就业：资金流向和用工需求会先动"
-      ],
-      "horizon": "短期"
-    },
-    {
-      "id": "TkFTQSBTY2ll",
-      "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
-      "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
-      "source": "NASA",
+      "id": "QnJpbmdpbmcg",
+      "title": "Bringing climate risk into focus with GenFocal",
+      "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
+      "source": "Google Research",
       "category": "frontier",
-      "score": 6.27,
-      "brief": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s Northrop Grumman…",
-      "why": "影响度靠前，命中「launch」，来源权威。",
+      "score": 8.84,
+      "brief": "Climate & Sustainability",
+      "why": "本轮影响度最高的一档，命中「climate」，来源权威。",
       "impact": [
         "技术路线与产业格局：谁先落地，谁就拿到下一轮定价权",
         "一手来源，可信度高，可直接引用"
@@ -76,42 +34,85 @@ window.SIGNAL_DAILY = {
       "horizon": "中期"
     },
     {
-      "id": "UmVudGVyc-KA",
-      "title": "Renters’ odds of having a mental disorder are 45% higher than homeowners’ – new study",
-      "url": "https://theconversation.com/renters-odds-of-having-a-mental-disorder-are-45-higher-than-homeowners-new-study-296159",
+      "id": "T3VyIHJlc2Vh",
+      "title": "Our research reveals some corals are rapidly adapting to warming oceans – but others aren’t",
+      "url": "https://theconversation.com/our-research-reveals-some-corals-are-rapidly-adapting-to-warming-oceans-but-others-arent-297138",
       "source": "The Conversation",
       "category": "frontier",
-      "score": 5.64,
-      "brief": "The data shows a stark gap in the mental health of homeowners and renters – even those with investment properties.",
-      "why": "影响度靠前，命中「study」。",
+      "score": 8.44,
+      "brief": "The world’s coral reefs are under threat from surging ocean temperatures and devastating marine heatwaves.",
+      "why": "本轮影响度最高的一档，命中「warming、research」。",
       "impact": [
         "技术路线与产业格局：谁先落地，谁就拿到下一轮定价权"
       ],
       "horizon": "中期"
+    },
+    {
+      "id": "6IGM6IO96L65",
+      "title": "职能边界与利益冲突治理：《金融法》草案二审稿观察",
+      "url": "https://opinion.caixin.com/2026-11-30/102510179.html",
+      "source": "财新",
+      "category": "economy",
+      "score": 8.05,
+      "brief": "一部'将所有金融活动纳入监管'的基础性法律，最终必须回答两个问题：监管权力自身的边界如何界定？ 图：视觉中国 2026年11月2日，十四届全国人大常委会第二十五次会议对《中华人民共和国金融法（草案）》进行二次审议，草案二次审议稿（以下简称\"二审稿\"）随即公开征求意见，截止日期为2026年12月5日。",
+      "why": "本轮影响度最高的一档，命中「冲突」。",
+      "impact": [
+        "资本与就业：资金流向和用工需求会先动",
+        "量化信号：2026年、11月"
+      ],
+      "horizon": "短期"
+    },
+    {
+      "id": "SXJhbiB3YXIg",
+      "title": "Iran war live: Gas facility hit in Saudi Arabia, Houthis claim attack",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss",
+      "source": "半岛电视台",
+      "category": "order",
+      "score": 7.89,
+      "brief": "Yemen's Houthis claim responsibility for a drone attack that hits a private gas facility in southern Saudi Arabia.",
+      "why": "本轮影响度最高的一档，命中「war」。",
+      "impact": [
+        "政策与监管口径：合规边界变了，商业模型跟着变"
+      ],
+      "horizon": "短期"
+    },
+    {
+      "id": "USZBOiBXaGF0",
+      "title": "Q&A: What does right-wing victory in Spain mean for climate and energy?",
+      "url": "https://www.carbonbrief.org/qa-what-does-right-wing-victory-in-spain-mean-for-climate-and-energy",
+      "source": "Carbon Brief",
+      "category": "survival",
+      "score": 7.86,
+      "brief": "After a snap election in Spain, the centre-left government of prime minister Pedro Sánchez is set to be replaced by… The post Q&A: What does right-wing victory in Spain mean for climate and…",
+      "why": "本轮影响度最高的一档，命中「climate」。",
+      "impact": [
+        "公共健康与资源约束：影响的是成本曲线和监管强度"
+      ],
+      "horizon": "长期"
     }
   ],
   "watch": [
     {
-      "title": "In Damascus, Syria, transforming war rubble into art and symbols of hope",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/in-damascus-syria-transforming-war-rubble-into-art-and-symbols-of-hope"
+      "title": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes",
+      "source": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss"
     },
     {
-      "title": "'They just kept killing': Ex-president's murder trial re-opens memories of violent drug war",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Why are there so many systems for tracking inequality and deprivation?",
+      "title": "Former Philippine President Duterte pleads not guilty at his ICC trial over killings during his war on drugs",
       "source": "德国之声",
-      "url": "https://www.dw.com/en/why-are-there-so-many-systems-for-tracking-inequality-and-deprivation/a-80027986?maca=en-rss-en-all-1573-rdf"
+      "url": "https://www.dw.com/en/former-philippine-president-duterte-pleads-not-guilty-at-his-icc-trial-over-killings-during-his-war-on-drugs/a-80094935?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+      "title": "War-scarred Sudan grapples with silent crisis of suicide and trauma",
+      "source": "半岛电视台",
+      "url": "https://www.aljazeera.com/features/2026/11/30/war-scarred-sudan-grapples-with-silent-crisis-of-suicide-and-trauma?traffic_source=rss"
     }
   ],
   "engine": "rules",
   "stats": {
-    "scanned": 1062,
-    "events": 1046,
-    "sources": "92/108",
+    "scanned": 1106,
+    "events": 1086,
+    "sources": "94/108",
     "candidates": 10
   }
 };
