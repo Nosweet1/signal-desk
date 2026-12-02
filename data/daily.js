@@ -1,118 +1,118 @@
 window.SIGNAL_DAILY = {
-  "date": "2026-12-01",
-  "generatedAt": "2026-12-01T00:07:13.688Z",
-  "headline": "主线：AI安全 / 芯片 / climate｜首条「T早报｜英伟达要求海外AI云服务商使用芯片位置…」",
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T00:58:42.055Z",
+  "headline": "主线：冲突 / warming / climate｜首条「特朗普：美国无意与伊朗达成协议以结束冲突」",
   "items": [
     {
-      "id": "VOaXqeaKpe-9",
-      "title": "T早报｜英伟达要求海外AI云服务商使用芯片位置验证工具；Anthropic因AI安全推迟下一代模型训练；中国台湾最大电信公司遭AI黑客攻击 4.6万笔个人资料泄露",
-      "url": "https://www.caixin.com/2026-12-01/102510263.html",
-      "source": "财新",
-      "category": "economy",
-      "score": 10.14,
-      "brief": "该工具于2025年推出，目前已覆盖超过10万块投入使用的数据中心GPU。 11月30日，中国台湾的电信公司中华电信公告称，黑客利用AI自动化攻击了中华电信的系统，约4.6万笔活动抽奖及赠奖资料疑似遭未授权存取。",
-      "why": "本轮影响度最高的一档，命中「AI安全、芯片」。",
-      "impact": [
-        "资本与就业：资金流向和用工需求会先动",
-        "量化信号：11月、30日"
-      ],
-      "horizon": "短期"
-    },
-    {
-      "id": "QnJpbmdpbmcg",
-      "title": "Bringing climate risk into focus with GenFocal",
-      "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
-      "source": "Google Research",
-      "category": "frontier",
-      "score": 8.84,
-      "brief": "Climate & Sustainability",
-      "why": "本轮影响度最高的一档，命中「climate」，来源权威。",
-      "impact": [
-        "技术路线与产业格局：谁先落地，谁就拿到下一轮定价权",
-        "一手来源，可信度高，可直接引用"
-      ],
-      "horizon": "中期"
-    },
-    {
-      "id": "T3VyIHJlc2Vh",
-      "title": "Our research reveals some corals are rapidly adapting to warming oceans – but others aren’t",
-      "url": "https://theconversation.com/our-research-reveals-some-corals-are-rapidly-adapting-to-warming-oceans-but-others-arent-297138",
-      "source": "The Conversation",
-      "category": "frontier",
-      "score": 8.44,
-      "brief": "The world’s coral reefs are under threat from surging ocean temperatures and devastating marine heatwaves.",
-      "why": "本轮影响度最高的一档，命中「warming、research」。",
-      "impact": [
-        "技术路线与产业格局：谁先落地，谁就拿到下一轮定价权"
-      ],
-      "horizon": "中期"
-    },
-    {
-      "id": "6IGM6IO96L65",
-      "title": "职能边界与利益冲突治理：《金融法》草案二审稿观察",
-      "url": "https://opinion.caixin.com/2026-11-30/102510179.html",
-      "source": "财新",
-      "category": "economy",
-      "score": 8.05,
-      "brief": "一部'将所有金融活动纳入监管'的基础性法律，最终必须回答两个问题：监管权力自身的边界如何界定？ 图：视觉中国 2026年11月2日，十四届全国人大常委会第二十五次会议对《中华人民共和国金融法（草案）》进行二次审议，草案二次审议稿（以下简称\"二审稿\"）随即公开征求意见，截止日期为2026年12月5日。",
-      "why": "本轮影响度最高的一档，命中「冲突」。",
-      "impact": [
-        "资本与就业：资金流向和用工需求会先动",
-        "量化信号：2026年、11月"
-      ],
-      "horizon": "短期"
-    },
-    {
-      "id": "SXJhbiB3YXIg",
-      "title": "Iran war live: Gas facility hit in Saudi Arabia, Houthis claim attack",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss",
-      "source": "半岛电视台",
+      "id": "54m55pyX5pmu",
+      "title": "特朗普：美国无意与伊朗达成协议以结束冲突",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741057.shtml",
+      "source": "中新网国际",
       "category": "order",
-      "score": 7.89,
-      "brief": "Yemen's Houthis claim responsibility for a drone attack that hits a private gas facility in southern Saudi Arabia.",
-      "why": "本轮影响度最高的一档，命中「war」。",
+      "score": 9.41,
+      "brief": "据路透社报道，美国总统特朗普当地时间12月1日表示，美方已无意与伊朗达成协议以结束冲突。 美国总统特朗普12月1日表示，美国已无意与伊朗达成协议以结束冲突。",
+      "why": "本轮影响度最高的一档，2 家媒体同时报道，命中「冲突」。",
+      "impact": [
+        "政策与监管口径：合规边界变了，商业模型跟着变",
+        "量化信号：12月、1日"
+      ],
+      "horizon": "短期"
+    },
+    {
+      "id": "R2xvYmFsIFdh",
+      "title": "Global Warming Has Crossed an Ominous Line. For a Few Days, at Least.",
+      "url": "https://www.nytimes.com/2026/12/01/climate/hot-november-days-2-degrees-celsius.html",
+      "source": "纽约时报",
+      "category": "order",
+      "score": 8.9,
+      "brief": "Average global temperatures have topped 2 degrees Celsius above preindustrial levels for nearly two weeks, a streak with no modern precedent.",
+      "why": "本轮影响度最高的一档，命中「warming」。",
       "impact": [
         "政策与监管口径：合规边界变了，商业模型跟着变"
       ],
       "horizon": "短期"
     },
     {
-      "id": "USZBOiBXaGF0",
-      "title": "Q&A: What does right-wing victory in Spain mean for climate and energy?",
-      "url": "https://www.carbonbrief.org/qa-what-does-right-wing-victory-in-spain-mean-for-climate-and-energy",
-      "source": "Carbon Brief",
+      "id": "Q2xpbWF0ZSBj",
+      "title": "Climate change makes a potentially record-breaking El Niño about six times as likely, study finds",
+      "url": "https://phys.org/news/2026-12-climate-potentially-el-nio.html",
+      "source": "Phys.org",
+      "category": "frontier",
+      "score": 8.7,
+      "brief": "Human-caused climate change has made the potentially record-breaking 2026 El Niño around six times more likely and significantly more intense than it would have been in a preindustrial…",
+      "why": "本轮影响度最高的一档，命中「climate、study」。",
+      "impact": [
+        "技术路线与产业格局：谁先落地，谁就拿到下一轮定价权"
+      ],
+      "horizon": "中期"
+    },
+    {
+      "id": "6Z-p5Zu96YCa",
+      "title": "韩国通胀居高不下，支持央行维持紧缩政策立场",
+      "url": "https://www.36kr.com/newsflashes/4094335273501441",
+      "source": "36氪 快讯",
+      "category": "frontier",
+      "score": 8.41,
+      "brief": "韩国数据与统计部周三公布的数据显示，11月消费者价格指数（CPI）同比上涨2.7%，涨幅较10月的2.8%略有放缓。 剔除波动较大的食品和能源价格后，核心通胀率从10月的2.8%加速至2.9%。",
+      "why": "本轮影响度最高的一档，命中「央行、政策」。",
+      "impact": [
+        "技术路线与产业格局：谁先落地，谁就拿到下一轮定价权",
+        "量化信号：2.8%、11月"
+      ],
+      "horizon": "中期"
+    },
+    {
+      "id": "RGVtb2NyYXRz",
+      "title": "Democrats Put Climate Policy in Stealth Mode",
+      "url": "https://www.nytimes.com/2026/12/01/climate/democrats-put-climate-policy-in-stealth-mode.html",
+      "source": "纽约时报 气候",
       "category": "survival",
-      "score": 7.86,
-      "brief": "After a snap election in Spain, the centre-left government of prime minister Pedro Sánchez is set to be replaced by… The post Q&A: What does right-wing victory in Spain mean for climate and…",
-      "why": "本轮影响度最高的一档，命中「climate」。",
+      "score": 8.27,
+      "brief": "As they prepare to take control of Congress and several statehouses, Democrats are adopting a quieter approach to addressing climate change.",
+      "why": "本轮影响度最高的一档，命中「climate、policy」。",
       "impact": [
         "公共健康与资源约束：影响的是成本曲线和监管强度"
       ],
       "horizon": "长期"
+    },
+    {
+      "id": "Q2VyZWJyYXPi",
+      "title": "Cerebras“化敌为友”、联手英伟达加速AI智能体推理，股价大涨17%",
+      "url": "https://wallstreetcn.com/articles/3787132",
+      "source": "华尔街见闻",
+      "category": "economy",
+      "score": 6.96,
+      "brief": "消息公布后，Cerebras股价1日周二大幅收涨逾17%，显示市场将这项合作视为对其技术路线和商业化前景的重要认可。 当地时间12月1日，英伟达在GTC大会上宣布，与AI芯片公司Cerebras达成多年期战略合作，用英伟达GB300 NVL72系统和Cerebras的晶圆级芯片系统，分别承担AI推理中处理用户指令和生成回答两个环节，以提升AI智能体的响应速度。",
+      "why": "影响度靠前，2 家媒体同时报道。",
+      "impact": [
+        "资本与就业：资金流向和用工需求会先动",
+        "量化信号：1日、12月"
+      ],
+      "horizon": "短期"
     }
   ],
   "watch": [
     {
-      "title": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes",
-      "source": "半岛电视台",
-      "url": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss"
+      "title": "联合国难民署2027年募捐呼吁获创纪录15.87亿美元承诺",
+      "source": "联合国新闻",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143289"
     },
     {
-      "title": "Former Philippine President Duterte pleads not guilty at his ICC trial over killings during his war on drugs",
-      "source": "德国之声",
-      "url": "https://www.dw.com/en/former-philippine-president-duterte-pleads-not-guilty-at-his-icc-trial-over-killings-during-his-war-on-drugs/a-80094935?maca=en-rss-en-all-1573-rdf"
+      "title": "Iran war live: Saudi Arabia, Qatar sign defence pact for joint coordination",
+      "source": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/2/iran-war-live-saudi-arabia-qatar-sign-defence-pact-for-joint-coordination?traffic_source=rss"
     },
     {
-      "title": "War-scarred Sudan grapples with silent crisis of suicide and trauma",
+      "title": "US advocacy group refers Trump and Rubio to ICC over Gaza, sanctions",
       "source": "半岛电视台",
-      "url": "https://www.aljazeera.com/features/2026/11/30/war-scarred-sudan-grapples-with-silent-crisis-of-suicide-and-trauma?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/12/1/us-advocacy-group-refers-trump-and-rubio-to-icc-over-gaza-sanctions?traffic_source=rss"
     }
   ],
   "engine": "rules",
   "stats": {
-    "scanned": 1106,
-    "events": 1086,
-    "sources": "94/108",
+    "scanned": 1155,
+    "events": 1134,
+    "sources": "96/108",
     "candidates": 10
   }
 };
