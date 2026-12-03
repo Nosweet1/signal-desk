@@ -1,118 +1,121 @@
 window.SIGNAL_DAILY = {
-  "date": "2026-12-02",
-  "generatedAt": "2026-12-02T00:58:42.055Z",
-  "headline": "主线：冲突 / warming / climate｜首条「特朗普：美国无意与伊朗达成协议以结束冲突」",
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T01:15:21.197Z",
+  "headline": "主线：extinction / biodiversity / 疫苗｜首条「Humans are driving Eart…」",
   "items": [
     {
-      "id": "54m55pyX5pmu",
-      "title": "特朗普：美国无意与伊朗达成协议以结束冲突",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741057.shtml",
-      "source": "中新网国际",
-      "category": "order",
-      "score": 9.41,
-      "brief": "据路透社报道，美国总统特朗普当地时间12月1日表示，美方已无意与伊朗达成协议以结束冲突。 美国总统特朗普12月1日表示，美国已无意与伊朗达成协议以结束冲突。",
-      "why": "本轮影响度最高的一档，2 家媒体同时报道，命中「冲突」。",
-      "impact": [
-        "政策与监管口径：合规边界变了，商业模型跟着变",
-        "量化信号：12月、1日"
-      ],
-      "horizon": "短期"
-    },
-    {
-      "id": "R2xvYmFsIFdh",
-      "title": "Global Warming Has Crossed an Ominous Line. For a Few Days, at Least.",
-      "url": "https://www.nytimes.com/2026/12/01/climate/hot-november-days-2-degrees-celsius.html",
-      "source": "纽约时报",
-      "category": "order",
-      "score": 8.9,
-      "brief": "Average global temperatures have topped 2 degrees Celsius above preindustrial levels for nearly two weeks, a streak with no modern precedent.",
-      "why": "本轮影响度最高的一档，命中「warming」。",
-      "impact": [
-        "政策与监管口径：合规边界变了，商业模型跟着变"
-      ],
-      "horizon": "短期"
-    },
-    {
-      "id": "Q2xpbWF0ZSBj",
-      "title": "Climate change makes a potentially record-breaking El Niño about six times as likely, study finds",
-      "url": "https://phys.org/news/2026-12-climate-potentially-el-nio.html",
+      "id": "SHVtYW5zIGFy",
+      "title": "Humans are driving Earth's second‑fastest mass extinction—but could become greatest force for biodiversity recovery",
+      "url": "https://phys.org/news/2026-12-humans-earth-secondfastest-mass-extinction.html",
       "source": "Phys.org",
       "category": "frontier",
-      "score": 8.7,
-      "brief": "Human-caused climate change has made the potentially record-breaking 2026 El Niño around six times more likely and significantly more intense than it would have been in a preindustrial…",
-      "why": "本轮影响度最高的一档，命中「climate、study」。",
-      "impact": [
-        "技术路线与产业格局：谁先落地，谁就拿到下一轮定价权"
-      ],
-      "horizon": "中期"
-    },
-    {
-      "id": "6Z-p5Zu96YCa",
-      "title": "韩国通胀居高不下，支持央行维持紧缩政策立场",
-      "url": "https://www.36kr.com/newsflashes/4094335273501441",
-      "source": "36氪 快讯",
-      "category": "frontier",
-      "score": 8.41,
-      "brief": "韩国数据与统计部周三公布的数据显示，11月消费者价格指数（CPI）同比上涨2.7%，涨幅较10月的2.8%略有放缓。 剔除波动较大的食品和能源价格后，核心通胀率从10月的2.8%加速至2.9%。",
-      "why": "本轮影响度最高的一档，命中「央行、政策」。",
+      "score": 10.54,
+      "brief": "A new study compares the speed of today’s biodiversity crisis with past upheavals. But humans have also found ways to enhance biodiversity – and could do much more.",
+      "why": "本轮影响度最高的一档，2 家媒体同时报道，命中「extinction、biodiversity」。",
       "impact": [
         "技术路线与产业格局：谁先落地，谁就拿到下一轮定价权",
-        "量化信号：2.8%、11月"
+        "量化信号：10km、20km"
       ],
       "horizon": "中期"
     },
     {
-      "id": "RGVtb2NyYXRz",
-      "title": "Democrats Put Climate Policy in Stealth Mode",
-      "url": "https://www.nytimes.com/2026/12/01/climate/democrats-put-climate-policy-in-stealth-mode.html",
-      "source": "纽约时报 气候",
-      "category": "survival",
-      "score": 8.27,
-      "brief": "As they prepare to take control of Congress and several statehouses, Democrats are adopting a quieter approach to addressing climate change.",
-      "why": "本轮影响度最高的一档，命中「climate、policy」。",
+      "id": "5pu-57uP5LiA",
+      "title": "曾经一针难求， HPV疫苗免费后为何接种不踊跃？",
+      "url": "https://www.caixin.com/2026-12-03/102511158.html",
+      "source": "财新",
+      "category": "economy",
+      "score": 9.78,
+      "brief": "学者认为，政策目标与公众认知之间仍存在落差，政策推行的核心在于先形成社会共识 【财新网】 作为预防宫颈癌最经济、有效的手段之一，2价HPV（人乳头瘤病毒）疫苗于2025年11月10日正式纳入国家免疫规划，面向年满13周岁的女孩免费接种。 但年底将近，各地疾控部门需要完成国家要求的70%首针接种率，却遇到了不小的困难。",
+      "why": "本轮影响度最高的一档，命中「疫苗」。",
       "impact": [
-        "公共健康与资源约束：影响的是成本曲线和监管强度"
+        "资本与就业：资金流向和用工需求会先动",
+        "量化信号：2025年、11月"
+      ],
+      "horizon": "短期"
+    },
+    {
+      "id": "MTLmnIgxMeaX",
+      "title": "12月11日大限将近，美政府停摆倒计时，伊朗战争成拨款法案最大障碍",
+      "url": "https://wallstreetcn.com/articles/3787234",
+      "source": "华尔街见闻",
+      "category": "economy",
+      "score": 9.19,
+      "brief": "Kaine则称，如果特朗普签署含限制条款的拨款案后又攻击伊朗，民主党可以在3月临时拨款到期后扣住后续国防经费作为反制。 打包内容还在谈 议员们还在讨论这份临时法案是否要捆绑年度国防政策法案、农业政策法案、对农民和灾民的紧急援助，以及推迟一项原定12月11日后生效的大麻制品禁令。",
+      "why": "本轮影响度最高的一档，命中「战争、法案」。",
+      "impact": [
+        "资本与就业：资金流向和用工需求会先动",
+        "量化信号：12月、11日"
+      ],
+      "horizon": "短期"
+    },
+    {
+      "id": "5Lmf6Zeo5Yay",
+      "title": "也门冲突升级加剧人道主义危机 联合国呼吁紧急增加援助资金",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143294",
+      "source": "联合国新闻",
+      "category": "order",
+      "score": 8.59,
+      "brief": "联合国秘书长也门问题特使格伦德贝里和人道主义事务助理秘书长兼紧急救济副协调员亚希亚周三在向安理会通报也门局势时警告称，也门冲突持续升级，人道主义危机进一步恶化。 目前，超过2200万人亟需人道主义援助和保护，超过1800万人面临严重粮食不安全。",
+      "why": "本轮影响度最高的一档，命中「冲突、联合国」，来源权威。",
+      "impact": [
+        "政策与监管口径：合规边界变了，商业模型跟着变",
+        "量化信号：2200万、1800万"
+      ],
+      "horizon": "短期"
+    },
+    {
+      "id": "TWVldCB0aGUg",
+      "title": "Meet the people working to save NI's coastline from climate change",
+      "url": "https://www.bbc.co.uk/news/articles/cjg462661wxgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC 科学",
+      "category": "survival",
+      "score": 8.42,
+      "brief": "The €9.6m CMAP project aims to protect Northern Ireland's coasts as sea levels rise due to climate change.",
+      "why": "本轮影响度最高的一档，命中「climate」，来源权威。",
+      "impact": [
+        "公共健康与资源约束：影响的是成本曲线和监管强度",
+        "一手来源，可信度高，可直接引用"
       ],
       "horizon": "长期"
     },
     {
-      "id": "Q2VyZWJyYXPi",
-      "title": "Cerebras“化敌为友”、联手英伟达加速AI智能体推理，股价大涨17%",
-      "url": "https://wallstreetcn.com/articles/3787132",
-      "source": "华尔街见闻",
-      "category": "economy",
-      "score": 6.96,
-      "brief": "消息公布后，Cerebras股价1日周二大幅收涨逾17%，显示市场将这项合作视为对其技术路线和商业化前景的重要认可。 当地时间12月1日，英伟达在GTC大会上宣布，与AI芯片公司Cerebras达成多年期战略合作，用英伟达GB300 NVL72系统和Cerebras的晶圆级芯片系统，分别承担AI推理中处理用户指令和生成回答两个环节，以提升AI智能体的响应速度。",
-      "why": "影响度靠前，2 家媒体同时报道。",
+      "id": "UnViaW8gd2Fy",
+      "title": "Rubio warns Ukraine war risks spreading into other countries",
+      "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "category": "order",
+      "score": 8.37,
+      "brief": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
+      "why": "本轮影响度最高的一档，命中「war」，来源权威。",
       "impact": [
-        "资本与就业：资金流向和用工需求会先动",
-        "量化信号：1日、12月"
+        "政策与监管口径：合规边界变了，商业模型跟着变",
+        "一手来源，可信度高，可直接引用"
       ],
       "horizon": "短期"
     }
   ],
   "watch": [
     {
-      "title": "联合国难民署2027年募捐呼吁获创纪录15.87亿美元承诺",
-      "source": "联合国新闻",
-      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143289"
+      "title": "Famine warnings ‘flashing red’ in Somalia, South Sudan and Sudan, UN says",
+      "source": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/3/famine-signs-flashing-red-in-somalia-south-sudan-and-sudan-un-says?traffic_source=rss"
     },
     {
-      "title": "Iran war live: Saudi Arabia, Qatar sign defence pact for joint coordination",
-      "source": "半岛电视台",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/2/iran-war-live-saudi-arabia-qatar-sign-defence-pact-for-joint-coordination?traffic_source=rss"
+      "title": "Democrats Cool to Shutdown Fight Over Defunding the Iran War",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/02/us/politics/democrats-shutdown-fight-iran-war.html"
     },
     {
-      "title": "US advocacy group refers Trump and Rubio to ICC over Gaza, sanctions",
+      "title": "Iran war live: Tehran threatens to hit regional energy hubs if attacked",
       "source": "半岛电视台",
-      "url": "https://www.aljazeera.com/news/2026/12/1/us-advocacy-group-refers-trump-and-rubio-to-icc-over-gaza-sanctions?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked?traffic_source=rss"
     }
   ],
   "engine": "rules",
   "stats": {
-    "scanned": 1155,
-    "events": 1134,
-    "sources": "96/108",
+    "scanned": 1172,
+    "events": 1150,
+    "sources": "94/108",
     "candidates": 10
   }
 };
