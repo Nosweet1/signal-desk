@@ -1,77 +1,47 @@
 window.SIGNAL_DAILY = {
-  "date": "2026-12-03",
-  "generatedAt": "2026-12-03T01:15:21.197Z",
-  "headline": "主线：extinction / biodiversity / 疫苗｜首条「Humans are driving Eart…」",
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T01:29:13.184Z",
+  "headline": "主线：climate / 冲突 / bill｜首条「How working toward clim…」",
   "items": [
     {
-      "id": "SHVtYW5zIGFy",
-      "title": "Humans are driving Earth's second‑fastest mass extinction—but could become greatest force for biodiversity recovery",
-      "url": "https://phys.org/news/2026-12-humans-earth-secondfastest-mass-extinction.html",
-      "source": "Phys.org",
+      "id": "SG93IHdvcmtp",
+      "title": "How working toward climate goals might affect housing affordability",
+      "url": "https://news.mit.edu/2026/how-working-toward-climate-goals-might-affect-housing-affordability-1203",
+      "source": "MIT News",
       "category": "frontier",
-      "score": 10.54,
-      "brief": "A new study compares the speed of today’s biodiversity crisis with past upheavals. But humans have also found ways to enhance biodiversity – and could do much more.",
-      "why": "本轮影响度最高的一档，2 家媒体同时报道，命中「extinction、biodiversity」。",
+      "score": 10.14,
+      "brief": "A new study suggests that while building energy codes help reduce carbon emissions, the financial burden falls disproportionately on low-income communities.",
+      "why": "本轮影响度最高的一档，命中「climate」，来源权威。",
       "impact": [
         "技术路线与产业格局：谁先落地，谁就拿到下一轮定价权",
-        "量化信号：10km、20km"
+        "一手来源，可信度高，可直接引用"
       ],
       "horizon": "中期"
     },
     {
-      "id": "5pu-57uP5LiA",
-      "title": "曾经一针难求， HPV疫苗免费后为何接种不踊跃？",
-      "url": "https://www.caixin.com/2026-12-03/102511158.html",
+      "id": "56a75bK45L-h",
+      "title": "离岸信托税制起步 学者建议完善征税规则、协调法律冲突",
+      "url": "https://economy.caixin.com/2026-12-04/102511510.html",
       "source": "财新",
       "category": "economy",
-      "score": 9.78,
-      "brief": "学者认为，政策目标与公众认知之间仍存在落差，政策推行的核心在于先形成社会共识 【财新网】 作为预防宫颈癌最经济、有效的手段之一，2价HPV（人乳头瘤病毒）疫苗于2025年11月10日正式纳入国家免疫规划，面向年满13周岁的女孩免费接种。 但年底将近，各地疾控部门需要完成国家要求的70%首针接种率，却遇到了不小的困难。",
-      "why": "本轮影响度最高的一档，命中「疫苗」。",
+      "score": 9.58,
+      "brief": "财政部、税务总局2026年7月24日发布并实施《关于离岸信托个人所得税有关事项的公告》（下称“21号公告”），规定取得离岸信托收益的纳税人在90天过渡期内完成申报缴纳个税，不加收滞纳金。 据国家税务总局11月11日披露，目前累计申报离岸信托个人所得税超1600亿元，带动全国10月个人所得税收入增长近90%。",
+      "why": "本轮影响度最高的一档，命中「冲突」。",
       "impact": [
         "资本与就业：资金流向和用工需求会先动",
-        "量化信号：2025年、11月"
+        "量化信号：2026年、7月"
       ],
       "horizon": "短期"
     },
     {
-      "id": "MTLmnIgxMeaX",
-      "title": "12月11日大限将近，美政府停摆倒计时，伊朗战争成拨款法案最大障碍",
-      "url": "https://wallstreetcn.com/articles/3787234",
-      "source": "华尔街见闻",
-      "category": "economy",
-      "score": 9.19,
-      "brief": "Kaine则称，如果特朗普签署含限制条款的拨款案后又攻击伊朗，民主党可以在3月临时拨款到期后扣住后续国防经费作为反制。 打包内容还在谈 议员们还在讨论这份临时法案是否要捆绑年度国防政策法案、农业政策法案、对农民和灾民的紧急援助，以及推迟一项原定12月11日后生效的大麻制品禁令。",
-      "why": "本轮影响度最高的一档，命中「战争、法案」。",
-      "impact": [
-        "资本与就业：资金流向和用工需求会先动",
-        "量化信号：12月、11日"
-      ],
-      "horizon": "短期"
-    },
-    {
-      "id": "5Lmf6Zeo5Yay",
-      "title": "也门冲突升级加剧人道主义危机 联合国呼吁紧急增加援助资金",
-      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143294",
-      "source": "联合国新闻",
-      "category": "order",
-      "score": 8.59,
-      "brief": "联合国秘书长也门问题特使格伦德贝里和人道主义事务助理秘书长兼紧急救济副协调员亚希亚周三在向安理会通报也门局势时警告称，也门冲突持续升级，人道主义危机进一步恶化。 目前，超过2200万人亟需人道主义援助和保护，超过1800万人面临严重粮食不安全。",
-      "why": "本轮影响度最高的一档，命中「冲突、联合国」，来源权威。",
-      "impact": [
-        "政策与监管口径：合规边界变了，商业模型跟着变",
-        "量化信号：2200万、1800万"
-      ],
-      "horizon": "短期"
-    },
-    {
-      "id": "TWVldCB0aGUg",
-      "title": "Meet the people working to save NI's coastline from climate change",
-      "url": "https://www.bbc.co.uk/news/articles/cjg462661wxgo?at_medium=RSS&at_campaign=rss",
+      "id": "Q2FybmV5IGFi",
+      "title": "Carney abandons 2030 climate target as his major projects bill advances",
+      "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
       "source": "BBC 科学",
       "category": "survival",
-      "score": 8.42,
-      "brief": "The €9.6m CMAP project aims to protect Northern Ireland's coasts as sea levels rise due to climate change.",
-      "why": "本轮影响度最高的一档，命中「climate」，来源权威。",
+      "score": 9.31,
+      "brief": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
+      "why": "本轮影响度最高的一档，命中「climate、bill」，来源权威。",
       "impact": [
         "公共健康与资源约束：影响的是成本曲线和监管强度",
         "一手来源，可信度高，可直接引用"
@@ -79,13 +49,42 @@ window.SIGNAL_DAILY = {
       "horizon": "长期"
     },
     {
-      "id": "UnViaW8gd2Fy",
-      "title": "Rubio warns Ukraine war risks spreading into other countries",
-      "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
+      "id": "Vm9sY2FuaWMg",
+      "title": "Volcanic eruptions—a hard-to-predict factor in meeting climate goals",
+      "url": "https://phys.org/news/2026-12-volcanic-eruptions-hard-factor-climate.html",
+      "source": "Phys.org",
+      "category": "frontier",
+      "score": 8.69,
+      "brief": "Tübingen researchers say big volcanic eruptions could delay meeting global climate targets by years or even decades. Using climate simulations, Dr. Moritz Adam, Tom Schürmann and professor…",
+      "why": "本轮影响度最高的一档，命中「climate」。",
+      "impact": [
+        "技术路线与产业格局：谁先落地，谁就拿到下一轮定价权"
+      ],
+      "horizon": "中期"
+    },
+    {
+      "id": "5Lit5pa55ZG8",
+      "title": "中方呼吁加大对武装冲突中海员保护问题的关注",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742416.shtml",
+      "source": "中新网国际",
       "category": "order",
-      "score": 8.37,
-      "brief": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
+      "score": 8.43,
+      "brief": "联合国安理会3日举行“保护受武装冲突影响的海员”高级别公开辩论会。 中国常驻联合国代表傅聪在会上发言，呼吁加大对武装冲突中海员保护问题的关注，共同维护公平、正义、开放、包容的海洋秩序。",
+      "why": "本轮影响度最高的一档，命中「冲突」。",
+      "impact": [
+        "政策与监管口径：合规边界变了，商业模型跟着变",
+        "量化信号：3日、12月"
+      ],
+      "horizon": "短期"
+    },
+    {
+      "id": "UnVzc2lhIHN1",
+      "title": "Russia summons UK and French ambassadors over dubious ‘transcript’ of supposed plot to extend Ukraine war",
+      "url": "https://www.theguardian.com/world/2026/dec/03/russia-transcript-uk-france-ukraine",
+      "source": "Guardian",
+      "category": "order",
+      "score": 7.82,
+      "brief": "The Kremlin’s embrace of the bizarre ‘conversation’ seems to bolster its strategy of portraying France and the UK as hostile powers Russia’s foreign ministry has summoned the British and…",
       "why": "本轮影响度最高的一档，命中「war」，来源权威。",
       "impact": [
         "政策与监管口径：合规边界变了，商业模型跟着变",
@@ -96,26 +95,26 @@ window.SIGNAL_DAILY = {
   ],
   "watch": [
     {
-      "title": "Famine warnings ‘flashing red’ in Somalia, South Sudan and Sudan, UN says",
-      "source": "半岛电视台",
-      "url": "https://www.aljazeera.com/news/2026/12/3/famine-signs-flashing-red-in-somalia-south-sudan-and-sudan-un-says?traffic_source=rss"
+      "title": "How an ancient asteroid cooked interstellar chemicals before crashing onto a UK driveway",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-ancient-asteroid-cooked-interstellar-chemicals.html"
     },
     {
-      "title": "Democrats Cool to Shutdown Fight Over Defunding the Iran War",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/02/us/politics/democrats-shutdown-fight-iran-war.html"
+      "title": "Houthi rebels strike central Riyadh for first time in years-long war",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/middle-east/20261203-houthi-rebels-strike-central-riyadh-for-first-time-in-years-long-war"
     },
     {
-      "title": "Iran war live: Tehran threatens to hit regional energy hubs if attacked",
-      "source": "半岛电视台",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked?traffic_source=rss"
+      "title": "UN Climate Chief Says Global Talks Need a Reset",
+      "source": "Inside Climate News",
+      "url": "https://insideclimatenews.org/news/03122026/un-climate-chief-cop-reform/"
     }
   ],
   "engine": "rules",
   "stats": {
-    "scanned": 1172,
-    "events": 1150,
-    "sources": "94/108",
+    "scanned": 1211,
+    "events": 1188,
+    "sources": "97/108",
     "candidates": 10
   }
 };
