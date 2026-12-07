@@ -1,32 +1,46 @@
 window.SIGNAL_DAILY = {
-  "date": "2026-12-06",
-  "generatedAt": "2026-12-06T04:02:11.358Z",
-  "headline": "主线：小行星 / 首次 / fusion｜首条「天问二号完成首次小行星采样」",
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T04:21:49.024Z",
+  "headline": "主线：央行 / 冲突 / war｜首条「12月7日央行开展3045亿元隔夜逆回购操作」",
   "items": [
     {
-      "id": "5aSp6Zeu5LqM",
-      "title": "天问二号完成首次小行星采样",
-      "url": "https://www.solidot.org/story?sid=86087",
-      "source": "Solidot",
-      "category": "frontier",
-      "score": 8.21,
-      "brief": "国家航天局报告，天问二号探测器于 2026 年 12 月 5 日对小行星 2016HO3 实施首次采样，成功获取到小行星样品。 当天 07 时 30 分，探测器在距离小行星 30 米高度，通过自主导航与控制完成与小行星转动速度、姿态匹配和采样区位置对准，竖直下降并高精度接触采样区，使用激励采样装置获取样品，之后顺利复飞。",
-      "why": "本轮影响度最高的一档，2 家媒体同时报道，命中「小行星、首次」。",
+      "id": "MTLmnIg35pel",
+      "title": "12月7日央行开展3045亿元隔夜逆回购操作",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744003.shtml",
+      "source": "中新网财经",
+      "category": "economy",
+      "score": 9.23,
+      "brief": "据中国人民银行网站消息，2026年12月7日中国人民银行以固定利率、数量招标方式开展了3045亿元隔夜逆回购操作，全额满足了一级交易商需求。",
+      "why": "本轮影响度最高的一档，命中「央行」。",
       "impact": [
-        "技术路线与产业格局：谁先落地，谁就拿到下一轮定价权",
-        "量化信号：2026年、12月"
+        "资本与就业：资金流向和用工需求会先动",
+        "量化信号：12月、7日"
       ],
-      "horizon": "中期"
+      "horizon": "短期"
     },
     {
-      "id": "Q2hhb3MsIGNv",
-      "title": "Chaos, confusion and a game that nearly didn't happen",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
+      "id": "44CQ5biC5Zy6",
+      "title": "【市场动态】英伟达董事会调查黄仁勋及一名前高管 涉利益冲突和潜在违法行为",
+      "url": "https://database.caixin.com/2026-12-07/102512431.html",
+      "source": "财新",
+      "category": "economy",
+      "score": 8.52,
+      "brief": "英伟达宣布推迟发布完整季度财务报告时披露了上述消息",
+      "why": "本轮影响度最高的一档，命中「冲突」。",
+      "impact": [
+        "资本与就业：资金流向和用工需求会先动"
+      ],
+      "horizon": "短期"
+    },
+    {
+      "id": "5Yia5p6c77yI",
+      "title": "刚果（金）东部冲突升级，两名援助人员遇害冲击埃博拉防控",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143316",
+      "source": "联合国新闻",
       "category": "order",
-      "score": 7.87,
-      "brief": "Manchester United's players were stuck on buses for three-and-a-half hours during a fan protest that almost caused their Premier League match against Coventry to be called off.",
-      "why": "本轮影响度最高的一档，命中「fusion」，来源权威。",
+      "score": 7.85,
+      "brief": "世界卫生组织周日表示，在刚果民主共和国（刚果（金））东部暴力事件激增的背景下，两名为世卫组织运输抗疫物资的司机在周六深夜遭武装人员袭击身亡，这阻碍了针对本迪布焦型埃博拉疫情的应对工作。",
+      "why": "本轮影响度最高的一档，命中「冲突」，来源权威。",
       "impact": [
         "政策与监管口径：合规边界变了，商业模型跟着变",
         "一手来源，可信度高，可直接引用"
@@ -34,42 +48,13 @@ window.SIGNAL_DAILY = {
       "horizon": "短期"
     },
     {
-      "id": "RGVtb2NyYXRz",
-      "title": "Democrats Are Quietly Rewriting Their Climate Agenda",
-      "url": "https://www.nytimes.com/2026/12/01/climate/democrats-climate-agenda-congress-states.html",
-      "source": "纽约时报 气候",
-      "category": "survival",
-      "score": 7.7,
-      "brief": "In the U.S. Capitol and in statehouses around the country, the party is looking for ways to advance climate initiatives without calling them that.",
-      "why": "本轮影响度最高的一档，命中「climate」。",
-      "impact": [
-        "公共健康与资源约束：影响的是成本曲线和监管强度"
-      ],
-      "horizon": "长期"
-    },
-    {
-      "id": "6J6N6LWEMy40",
-      "title": "融资3.45亿美元后，最“微创”的脑机Synchron卡在引线上",
-      "url": "https://www.huxiu.com/article/4911243.html",
-      "source": "虎嗅",
-      "category": "economy",
-      "score": 7.47,
-      "brief": "11月12日，据WIRED报道，脑机接口公司Synchron主动暂停了第二代Stentrode脑机接口在美国、澳大利亚和加拿大多中心临床试验的患者入组。",
-      "why": "本轮影响度最高的一档，命中「脑机」。",
-      "impact": [
-        "资本与就业：资金流向和用工需求会先动",
-        "量化信号：11月、12日"
-      ],
-      "horizon": "短期"
-    },
-    {
       "id": "SXJhbiB3YXIg",
-      "title": "Iran war live: IRGC says five tankers on fire; Hezbollah protests in Beirut",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss",
+      "title": "Iran war live: US says F-16 downed near Hormuz hit by another US aircraft",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss",
       "source": "半岛电视台",
       "category": "order",
-      "score": 7.36,
-      "brief": "Hezbollah says its supporters will continue protests against decision to send a weapons case to country's highest court.",
+      "score": 7.32,
+      "brief": "US military says the fighter jet was shot down due to 'incorrect targeting' by another US aircraft.",
       "why": "本轮影响度最高的一档，命中「war」。",
       "impact": [
         "政策与监管口径：合规边界变了，商业模型跟着变"
@@ -77,43 +62,56 @@ window.SIGNAL_DAILY = {
       "horizon": "短期"
     },
     {
-      "id": "5Zu95Lqn5YKo",
-      "title": "国产储能产品走俏海外 订单按小时调度发货",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743555.shtml",
-      "source": "中新网财经",
-      "category": "economy",
-      "score": 7.21,
-      "brief": "临近年底，广东深圳储能企业迎来集中出货高峰，便携储能、家庭储能产品在欧洲、北美等市场持续热销，部分品类出现脱销。 数据显示，今年前三季度全球储能电池出货量达779.9GWh（吉瓦时），同比增长73%，出货量前17名的企业中16家来自中国，合计市场份额超过92%。",
-      "why": "本轮影响度最高的一档，2 家媒体同时报道，命中「储能」。",
+      "id": "VGFrZSBtZSBo",
+      "title": "Take me home, country roads: how self-driving electric cars could slash demand for domestic air travel – and cut emissions",
+      "url": "https://theconversation.com/take-me-home-country-roads-how-self-driving-electric-cars-could-slash-demand-for-domestic-air-travel-and-cut-emissions-294477",
+      "source": "The Conversation",
+      "category": "frontier",
+      "score": 7.15,
+      "brief": "The Melbourne to Sydney aviation route is one of the busiest in the world. But if self-driving electric cars arrived, more and more people would stay on the ground.",
+      "why": "本轮影响度最高的一档，命中「emissions」。",
       "impact": [
-        "资本与就业：资金流向和用工需求会先动",
-        "量化信号：779.9GW、73%"
+        "技术路线与产业格局：谁先落地，谁就拿到下一轮定价权"
       ],
-      "horizon": "短期"
+      "horizon": "中期"
+    },
+    {
+      "id": "RGlzaW5mb3Jt",
+      "title": "Disinformation is delaying climate action. How can universities help fight back?",
+      "url": "https://theconversation.com/disinformation-is-delaying-climate-action-how-can-universities-help-fight-back-297515",
+      "source": "The Conversation",
+      "category": "frontier",
+      "score": 6.58,
+      "brief": "From misleading climate claims to AI-generated deception, a new report examines the risk of climate misinformation and what universities can do to tackle it.",
+      "why": "影响度靠前，命中「climate」。",
+      "impact": [
+        "技术路线与产业格局：谁先落地，谁就拿到下一轮定价权"
+      ],
+      "horizon": "中期"
     }
   ],
   "watch": [
     {
-      "title": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
-      "source": "Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general"
+      "title": "能源内参｜全国首单“证电合一”跨境绿电交易落地；电网公平开放再进一步 新办法可行使行政处罚",
+      "source": "财新",
+      "url": "https://www.caixin.com/2026-12-07/102512414.html"
     },
     {
-      "title": "Iran’s national identity in the face of the US-Israeli War",
-      "source": "半岛电视台",
-      "url": "https://www.aljazeera.com/video/upfront/2026/12/5/irans-national-identity-in-the-face-of-the-us-israeli-war?traffic_source=rss"
+      "title": "Trump is running out of time in Iran as Democrats vow to defund his war",
+      "source": "FT",
+      "url": "https://www.ft.com/content/8fae43a8-84d9-4ec0-a460-ed6953e1e6c6?syn-25a6b1a6=1"
     },
     {
-      "title": "特朗普宣布迈克尔·华尔兹出任白宫新闻秘书",
-      "source": "中新网国际",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743544.shtml"
+      "title": "大庆油田含水化验装上“精准标尺” 单日检测能力提升三倍",
+      "source": "中新网财经",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744109.shtml"
     }
   ],
   "engine": "rules",
   "stats": {
-    "scanned": 1207,
-    "events": 1183,
-    "sources": "94/108",
+    "scanned": 1214,
+    "events": 1192,
+    "sources": "96/108",
     "candidates": 10
   }
 };
