@@ -1,89 +1,91 @@
 window.SIGNAL_DAILY = {
-  "date": "2026-12-08",
-  "generatedAt": "2026-12-08T08:18:56.176Z",
-  "headline": "主线：央行 / 法案 / AI安全｜首条「法国央行行长呼吁议会能够通过削减赤字的预算法案」",
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T07:46:17.850Z",
+  "headline": "主线：战争 / climate / emissions｜首条「美国“战争部”更名条款，删了」",
   "items": [
     {
-      "id": "5rOV5Zu95aSu",
-      "title": "法国央行行长呼吁议会能够通过削减赤字的预算法案",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744644.shtml",
+      "id": "576O5Zu94oCc",
+      "title": "美国“战争部”更名条款，删了",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745429.shtml",
       "source": "中新网国际",
       "category": "order",
-      "score": 8.93,
-      "brief": "法国央行行长穆兰当地时间6日晚通过社交媒体发文，呼吁法国议会能够通过“一份削减赤字的预算”。 他同时认为法国“并未陷入金融危机”。",
-      "why": "本轮影响度最高的一档，命中「央行、法案」。",
+      "score": 9.2,
+      "brief": "美国国会两党谈判代表8日公布拨款规模达1.15万亿美元的2027财年《国防授权法案》妥协版本。 其中显示，共和党政府寻求从法律上把国防部正式更名为“战争部”这一条款已被删除。",
+      "why": "本轮影响度最高的一档，命中「战争」。",
       "impact": [
         "政策与监管口径：合规边界变了，商业模型跟着变",
+        "量化信号：1.15万、8日"
+      ],
+      "horizon": "短期"
+    },
+    {
+      "id": "U2NvdGxhbmQn",
+      "title": "Scotland's climate risk outpacing preparedness, advisors warn",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0lw95w1z4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC 科学",
+      "category": "survival",
+      "score": 8.35,
+      "brief": "The Climate Change Committee says progress is being made but not quickly enough to meet the growing threat.",
+      "why": "本轮影响度最高的一档，命中「climate」，来源权威。",
+      "impact": [
+        "公共健康与资源约束：影响的是成本曲线和监管强度",
+        "一手来源，可信度高，可直接引用"
+      ],
+      "horizon": "长期"
+    },
+    {
+      "id": "Q29sbGFwc2Ug",
+      "title": "Collapse of vital Atlantic current is ‘existential threat’, says Iceland’s climate minister",
+      "url": "https://www.theguardian.com/environment/2026/dec/09/collapse-atlantic-current-amoc-existential-threat-iceland-climate",
+      "source": "Guardian",
+      "category": "order",
+      "score": 8.34,
+      "brief": "Other governments urged to take risk of weakening Amoc seriously as it would ‘hit almost everything we depend on’ The collapse of the key Atlantic current that warms western Europe is an…",
+      "why": "本轮影响度最高的一档，命中「climate」，来源权威。",
+      "impact": [
+        "政策与监管口径：合规边界变了，商业模型跟着变",
+        "一手来源，可信度高，可直接引用"
+      ],
+      "horizon": "短期"
+    },
+    {
+      "id": "6K6u5oGv5Lya",
+      "title": "议息会议前夕 特朗普助理被曝给美联储理事发邮件要求降息",
+      "url": "https://international.caixin.com/2026-12-09/102513518.html",
+      "source": "财新",
+      "category": "economy",
+      "score": 7.85,
+      "brief": "市场预期，美联储主席沃什将于周三下午宣布加息25个基点，将联邦基金利率目标区间上调至4%-4.25%，以遏制高于目标的通胀。 特朗普称美国应实现20%甚至25%的GDP增速，而低利率将使之成为可能。",
+      "why": "本轮影响度最高的一档，2 家媒体同时报道。",
+      "impact": [
+        "资本与就业：资金流向和用工需求会先动",
         "量化信号：12月、8日"
       ],
       "horizon": "短期"
     },
     {
-      "id": "QeiCoeS4ieWk",
-      "title": "A股三大股指早盘集体下跌，大消费再度活跃，科创50跌超1%，AI安全调整，恒指震荡上涨，科网股部分反弹",
-      "url": "https://wallstreetcn.com/articles/3787558",
-      "source": "华尔街见闻",
+      "id": "RmVhcnMgb3Zl",
+      "title": "Fears over climate change impact on sugar prices",
+      "url": "https://www.bbc.co.uk/news/articles/cj4gndlx5e7wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC 商业",
       "category": "economy",
-      "score": 8.66,
-      "brief": "核心市场走势： A股 ：截至发稿，沪指跌0.20%，深成指跌0.14%，创业板指跌0.46%。 债市 ：国债期货多数下跌，截至发稿，30年期主力合约涨0.19%，10年期主力合约持平，5年期主力合约跌0.01%，2年期主力合约跌0.01%。",
-      "why": "本轮影响度最高的一档，命中「AI安全」。",
-      "impact": [
-        "资本与就业：资金流向和用工需求会先动",
-        "量化信号：1%、0.01%"
-      ],
-      "horizon": "短期"
-    },
-    {
-      "id": "QXR0YWNrcyBv",
-      "title": "Attacks on water systems are now a common feature of war",
-      "url": "https://www.aljazeera.com/opinions/2026/12/8/attacks-on-water-systems-are-now-a-common-feature-of-war?traffic_source=rss",
-      "source": "半岛电视台",
-      "category": "order",
-      "score": 7.69,
-      "brief": "Urgent action is needed to uphold international law and stop the targeting of water infrastructure in war.",
-      "why": "本轮影响度最高的一档，命中「war」。",
-      "impact": [
-        "政策与监管口径：合规边界变了，商业模型跟着变"
-      ],
-      "horizon": "短期"
-    },
-    {
-      "id": "RmlyZSBpbiBh",
-      "title": "Fire in a warming world: what other countries can learn from northern Australia",
-      "url": "https://theconversation.com/fire-in-a-warming-world-what-other-countries-can-learn-from-northern-australia-293442",
-      "source": "The Conversation",
-      "category": "frontier",
-      "score": 7.68,
-      "brief": "Our new study reveals how Indigenous-led fire management is helping prevent large, destructive fires.",
-      "why": "本轮影响度最高的一档，命中「warming」。",
-      "impact": [
-        "技术路线与产业格局：谁先落地，谁就拿到下一轮定价权"
-      ],
-      "horizon": "中期"
-    },
-    {
-      "id": "VS5TLiBOYXZ5",
-      "title": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
-      "url": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html",
-      "source": "CNBC",
-      "category": "economy",
-      "score": 7.66,
-      "brief": "More U.S. service members on Navy aircraft carriers have died by suicide since the Iran war began than have been killed by enemy fire in the conflict.",
-      "why": "本轮影响度最高的一档，命中「war」。",
+      "score": 7.72,
+      "brief": "Slough sugar factory warns climate change could drive up prices.",
+      "why": "本轮影响度最高的一档，命中「climate」。",
       "impact": [
         "资本与就业：资金流向和用工需求会先动"
       ],
       "horizon": "短期"
     },
     {
-      "id": "TkFTQSdzIERB",
-      "title": "NASA's DART mission created a huge crater on the asteroid Dimorphos",
-      "url": "https://phys.org/news/2026-12-nasa-dart-mission-huge-crater.html",
+      "id": "V2h5IGNsZWFu",
+      "title": "Why cleaner technology hasn't cut emissions per worker in most countries",
+      "url": "https://phys.org/news/2026-12-cleaner-technology-hasnt-emissions-worker.html",
       "source": "Phys.org",
       "category": "frontier",
-      "score": 7.37,
-      "brief": "NASA's DART (Double Asteroid Redirection Test) mission was simple. It wasn't meant to study its target, Dimorphos. It was meant to slam into it and see what would happen.",
-      "why": "本轮影响度最高的一档，命中「asteroid」。",
+      "score": 7.27,
+      "brief": "该信源未提供摘要，点标题看原文。",
+      "why": "本轮影响度最高的一档，命中「emissions」。",
       "impact": [
         "技术路线与产业格局：谁先落地，谁就拿到下一轮定价权"
       ],
@@ -92,25 +94,25 @@ window.SIGNAL_DAILY = {
   ],
   "watch": [
     {
-      "title": "Australia’s business conditions plummet amid recession fears, survey finds",
-      "source": "半岛电视台",
-      "url": "https://www.aljazeera.com/economy/2026/12/8/australias-business-conditions-plummet-amid-recession-fears-survey-finds?traffic_source=rss"
+      "title": "UK climate adviser says she has ‘real worry’ ministers will weaken pledges",
+      "source": "Guardian",
+      "url": "https://www.theguardian.com/environment/2026/dec/09/uk-climate-adviser-says-she-has-real-worry-ministers-will-weaken-pledges"
     },
     {
-      "title": "Statement by Commissioner Lahbib on behalf of the EU and EU Member States at the Humanity in War Conference",
-      "source": "欧盟委员会",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2717"
+      "title": "New Zealand’s ‘vague’ plan to cut emissions is unlawful, high court rules",
+      "source": "Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/09/new-zealand-net-zero-emissions-plan-unlawful-high-court-rules-climate-action-nz"
     },
     {
-      "title": "Amnesty honours ‘extraordinary conscience’ of Gaza war critics",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/middle-east/20261208-amnesty-hands-rights-prize-to-critics-of-israel-s-gaza-war"
+      "title": "Senate motion to block Trump from sharing nuclear technology with Saudi Arabia fails",
+      "source": "Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia"
     }
   ],
   "engine": "rules",
   "stats": {
-    "scanned": 1175,
-    "events": 1158,
+    "scanned": 1156,
+    "events": 1123,
     "sources": "96/108",
     "candidates": 10
   }
