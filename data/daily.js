@@ -1,119 +1,119 @@
 window.SIGNAL_DAILY = {
-  "date": "2026-12-09",
-  "generatedAt": "2026-12-09T07:46:17.850Z",
-  "headline": "主线：战争 / climate / emissions｜首条「美国“战争部”更名条款，删了」",
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T11:23:17.915Z",
+  "headline": "主线：央行 / 量子计算 / 利率｜首条「12月加息已完全定价，摩根大通：日本央行下一次…」",
   "items": [
     {
-      "id": "576O5Zu94oCc",
-      "title": "美国“战争部”更名条款，删了",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745429.shtml",
-      "source": "中新网国际",
-      "category": "order",
-      "score": 9.2,
-      "brief": "美国国会两党谈判代表8日公布拨款规模达1.15万亿美元的2027财年《国防授权法案》妥协版本。 其中显示，共和党政府寻求从法律上把国防部正式更名为“战争部”这一条款已被删除。",
-      "why": "本轮影响度最高的一档，命中「战争」。",
+      "id": "MTLmnIjliqDm",
+      "title": "12月加息已完全定价，摩根大通：日本央行下一次加息或在明年3月",
+      "url": "https://wallstreetcn.com/articles/3787797",
+      "source": "华尔街见闻",
+      "category": "economy",
+      "score": 9.13,
+      "brief": "据摩根大通12月10日发布的报告，日本央行下周大概率加息25个基点，将政策利率上调至1.5%，但本轮加息的终点可能在2%以上。 如果日本央行逐步确认中性利率高于2%，市场将面临终端利率预期上修的压力。",
+      "why": "本轮影响度最高的一档，命中「央行」。",
       "impact": [
-        "政策与监管口径：合规边界变了，商业模型跟着变",
-        "量化信号：1.15万、8日"
+        "资本与就业：资金流向和用工需求会先动",
+        "量化信号：2%、1.5%"
       ],
       "horizon": "短期"
     },
     {
-      "id": "U2NvdGxhbmQn",
-      "title": "Scotland's climate risk outpacing preparedness, advisors warn",
-      "url": "https://www.bbc.co.uk/news/articles/c3n0lw95w1z4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC 科学",
-      "category": "survival",
-      "score": 8.35,
-      "brief": "The Climate Change Committee says progress is being made but not quickly enough to meet the growing threat.",
-      "why": "本轮影响度最高的一档，命中「climate」，来源权威。",
+      "id": "R29vZ2xlIOen",
+      "title": "Google 称 13 台量子计算机能在 21 秒内破解一个比特币私钥",
+      "url": "https://www.solidot.org/story?sid=86133",
+      "source": "Solidot",
+      "category": "frontier",
+      "score": 8.78,
+      "brief": "将在交易确认前恢复私钥的理论概率从 61.4% 提高至 96.6%。 比特币平均每 10 分钟产生一个区块，研究人员的数学模型显示，在交易确认前恢复私钥的概率将从 61.4% 跃升至 96.6%。",
+      "why": "本轮影响度最高的一档，命中「量子计算」。",
       "impact": [
-        "公共健康与资源约束：影响的是成本曲线和监管强度",
-        "一手来源，可信度高，可直接引用"
+        "技术路线与产业格局：谁先落地，谁就拿到下一轮定价权",
+        "量化信号：61.4%、96.6%"
+      ],
+      "horizon": "中期"
+    },
+    {
+      "id": "5Yqg5ou_5aSn",
+      "title": "加拿大央行将基准利率上调25个基点",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-10/10746067.shtml",
+      "source": "中新网国际",
+      "category": "order",
+      "score": 8.78,
+      "brief": "渥太华消息：加拿大银行(央行)当地时间9日宣布将基准利率上调25个基点至2.75%，为今年第二次加息。",
+      "why": "本轮影响度最高的一档，命中「央行、利率」。",
+      "impact": [
+        "政策与监管口径：合规边界变了，商业模型跟着变",
+        "量化信号：2.75%、12月"
+      ],
+      "horizon": "短期"
+    },
+    {
+      "id": "5Y2w5bqm54m5",
+      "title": "印度特伦甘纳邦尼帕病毒感染已致5人死亡",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-10/10746244.shtml",
+      "source": "中新网国际",
+      "category": "order",
+      "score": 8.17,
+      "brief": "新德里消息：印度南部特伦甘纳邦卫生部门当地时间9日发布通报称，该邦累计报告6例尼帕病毒感染确诊病例，其中5人死亡，1人正在接受治疗。",
+      "why": "本轮影响度最高的一档，命中「病毒」。",
+      "impact": [
+        "政策与监管口径：合规边界变了，商业模型跟着变",
+        "量化信号：12月、10日"
+      ],
+      "horizon": "短期"
+    },
+    {
+      "id": "VU4gbGFuZCBy",
+      "title": "UN land report: Five key takeaways for climate, food, nature and people",
+      "url": "https://www.carbonbrief.org/un-land-report-five-key-takeaways-for-climate-food-nature-and-people",
+      "source": "Carbon Brief",
+      "category": "survival",
+      "score": 8.1,
+      "brief": "该信源未提供摘要，点标题看原文。",
+      "why": "本轮影响度最高的一档，命中「climate」。",
+      "impact": [
+        "公共健康与资源约束：影响的是成本曲线和监管强度"
       ],
       "horizon": "长期"
     },
     {
-      "id": "Q29sbGFwc2Ug",
-      "title": "Collapse of vital Atlantic current is ‘existential threat’, says Iceland’s climate minister",
-      "url": "https://www.theguardian.com/environment/2026/dec/09/collapse-atlantic-current-amoc-existential-threat-iceland-climate",
-      "source": "Guardian",
-      "category": "order",
-      "score": 8.34,
-      "brief": "Other governments urged to take risk of weakening Amoc seriously as it would ‘hit almost everything we depend on’ The collapse of the key Atlantic current that warms western Europe is an…",
-      "why": "本轮影响度最高的一档，命中「climate」，来源权威。",
-      "impact": [
-        "政策与监管口径：合规边界变了，商业模型跟着变",
-        "一手来源，可信度高，可直接引用"
-      ],
-      "horizon": "短期"
-    },
-    {
-      "id": "6K6u5oGv5Lya",
-      "title": "议息会议前夕 特朗普助理被曝给美联储理事发邮件要求降息",
-      "url": "https://international.caixin.com/2026-12-09/102513518.html",
-      "source": "财新",
+      "id": "V2FyIG9yIG5v",
+      "title": "War or no war, Abu Dhabi wants to be the capital of capital",
+      "url": "https://www.economist.com/finance-and-economics/2026/12/10/war-or-no-war-abu-dhabi-wants-to-be-the-capital-of-capital",
+      "source": "经济学人",
       "category": "economy",
-      "score": 7.85,
-      "brief": "市场预期，美联储主席沃什将于周三下午宣布加息25个基点，将联邦基金利率目标区间上调至4%-4.25%，以遏制高于目标的通胀。 特朗普称美国应实现20%甚至25%的GDP增速，而低利率将使之成为可能。",
-      "why": "本轮影响度最高的一档，2 家媒体同时报道。",
-      "impact": [
-        "资本与就业：资金流向和用工需求会先动",
-        "量化信号：12月、8日"
-      ],
-      "horizon": "短期"
-    },
-    {
-      "id": "RmVhcnMgb3Zl",
-      "title": "Fears over climate change impact on sugar prices",
-      "url": "https://www.bbc.co.uk/news/articles/cj4gndlx5e7wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC 商业",
-      "category": "economy",
-      "score": 7.72,
-      "brief": "Slough sugar factory warns climate change could drive up prices.",
-      "why": "本轮影响度最高的一档，命中「climate」。",
+      "score": 7.74,
+      "brief": "Its annual financial shindig was a show of ambition",
+      "why": "本轮影响度最高的一档，命中「war」。",
       "impact": [
         "资本与就业：资金流向和用工需求会先动"
       ],
       "horizon": "短期"
-    },
-    {
-      "id": "V2h5IGNsZWFu",
-      "title": "Why cleaner technology hasn't cut emissions per worker in most countries",
-      "url": "https://phys.org/news/2026-12-cleaner-technology-hasnt-emissions-worker.html",
-      "source": "Phys.org",
-      "category": "frontier",
-      "score": 7.27,
-      "brief": "该信源未提供摘要，点标题看原文。",
-      "why": "本轮影响度最高的一档，命中「emissions」。",
-      "impact": [
-        "技术路线与产业格局：谁先落地，谁就拿到下一轮定价权"
-      ],
-      "horizon": "中期"
     }
   ],
   "watch": [
     {
-      "title": "UK climate adviser says she has ‘real worry’ ministers will weaken pledges",
-      "source": "Guardian",
-      "url": "https://www.theguardian.com/environment/2026/dec/09/uk-climate-adviser-says-she-has-real-worry-ministers-will-weaken-pledges"
+      "title": "安理会审议刚果（金）局势：东部冲突持续，埃博拉疫情应对受阻",
+      "source": "联合国新闻",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143331"
     },
     {
-      "title": "New Zealand’s ‘vague’ plan to cut emissions is unlawful, high court rules",
-      "source": "Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/09/new-zealand-net-zero-emissions-plan-unlawful-high-court-rules-climate-action-nz"
+      "title": "As Ukraine War Weighs on Russians, Putin Holds Marathon Annual News Conference",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html"
     },
     {
-      "title": "Senate motion to block Trump from sharing nuclear technology with Saudi Arabia fails",
-      "source": "Guardian",
-      "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia"
+      "title": "How Putin’s war is wrecking Russia",
+      "source": "经济学人",
+      "url": "https://www.economist.com/leaders/2026/12/10/how-putins-war-is-wrecking-russia"
     }
   ],
   "engine": "rules",
   "stats": {
-    "scanned": 1156,
-    "events": 1123,
-    "sources": "96/108",
+    "scanned": 1218,
+    "events": 1194,
+    "sources": "97/108",
     "candidates": 10
   }
 };
