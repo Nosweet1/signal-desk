@@ -1,16 +1,16 @@
 window.SIGNAL_DAILY = {
-  "date": "2026-12-12",
-  "generatedAt": "2026-12-12T12:23:41.133Z",
-  "headline": "主线：war / 粮食 / biodiversity｜首条「Iran War Could Usher in…」",
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T10:02:01.059Z",
+  "headline": "主线：war / 核武 / 战争｜首条「Ukrainian steel town in…」",
   "items": [
     {
-      "id": "SXJhbiBXYXIg",
-      "title": "Iran War Could Usher in a New Energy World Order",
-      "url": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
-      "source": "纽约时报",
+      "id": "VWtyYWluaWFu",
+      "title": "Ukrainian steel town in dire straits as Russia's war grinds on",
+      "url": "https://www.dw.com/en/ukrainian-steel-town-in-dire-straits-as-russia-s-war-grinds-on/a-80193361?maca=en-rss-en-all-1573-rdf",
+      "source": "德国之声",
       "category": "order",
-      "score": 8.68,
-      "brief": "The war with Iran has spurred investments in electric vehicles, solar panels and other technologies that insulate people from high oil and gas prices. But will that continue if fuel prices…",
+      "score": 8.55,
+      "brief": "Kryvyi Rih was once an industrial powerhouse, but key production sites are shutting down amid Russia's relentless attacks. What does this mean for the city's residents?",
       "why": "本轮影响度最高的一档，命中「war」。",
       "impact": [
         "政策与监管口径：合规边界变了，商业模型跟着变"
@@ -18,71 +18,74 @@ window.SIGNAL_DAILY = {
       "horizon": "短期"
     },
     {
-      "id": "6auY5L2N5YaN",
-      "title": "高位再增产，为何还要毫不放松抓好粮食生产",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747522.shtml",
-      "source": "中新网财经",
+      "id": "44CQ5LiT6aKY",
+      "title": "【专题报道 | 前方视野】人工智能介入核武器决策：人类能否守住核战争的最后防线？",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143351",
+      "source": "联合国新闻",
+      "category": "order",
+      "score": 8.45,
+      "brief": "据报道，2026年春季，美国与伊朗发生军事冲突期间，一名美国情报分析人员使用人工智能聊天机器人处理六份信号情报。 人工智能随后给出了一个令人震惊的结论：一艘船正在通过霍尔木兹海峡，船上载有与伊朗核武器计划有关的部件。",
+      "why": "本轮影响度最高的一档，命中「核武、战争」，来源权威。",
+      "impact": [
+        "政策与监管口径：合规边界变了，商业模型跟着变",
+        "量化信号：2026年"
+      ],
+      "horizon": "短期"
+    },
+    {
+      "id": "6LWE5rex5aSu",
+      "title": "资深央行记者：压不住通胀，美联储可能扼杀美国经济",
+      "url": "https://wallstreetcn.com/articles/3787971",
+      "source": "华尔街见闻",
       "category": "economy",
-      "score": 8.33,
-      "brief": "2026年全国粮食实现增产丰收。 国家统计局数据显示，今年全国粮食总产量14447亿斤，比2025年增加149亿斤，增长1.0%。",
-      "why": "本轮影响度最高的一档，命中「粮食」。",
+      "score": 8.07,
+      "brief": "美联储在上周将基准利率上调25个基点至4%至4.25%区间，为年内第二次加息。 目前收益率曲线虽未倒挂，但正变得更加平坦：10年期美国国债收益率仅比2年期收益率高0.17个百分点，比3个月期国债收益率高0.58个百分点。",
+      "why": "本轮影响度最高的一档，命中「央行、通胀」。",
       "impact": [
         "资本与就业：资金流向和用工需求会先动",
-        "量化信号：14447亿、2026年"
+        "量化信号：4.25%、2025年"
       ],
       "horizon": "短期"
     },
     {
-      "id": "QmlvZGl2ZXJz",
-      "title": "Biodiversity as Europe's strategic asset toward 2050: 127 research priorities for a resilient future",
-      "url": "https://phys.org/news/2026-12-biodiversity-europe-strategic-asset-priorities.html",
-      "source": "Phys.org",
+      "id": "5qyn6Iux5pel",
+      "title": "欧英日央行，下周或集体加息",
+      "url": "https://www.36kr.com/newsflashes/4110234161317385",
+      "source": "36氪 快讯",
       "category": "frontier",
-      "score": 8.01,
-      "brief": "Europe's food, water, health, security and economy all depend on nature. As the EU works to strengthen its resilience, competitiveness and strategic autonomy while simultaneously delivering…",
-      "why": "本轮影响度最高的一档，命中「biodiversity、research」。",
+      "score": 7.76,
+      "brief": "据彭博社12月13日报道，下周，英国央行、欧洲央行和日本央行预计都将加息，推动通胀重新回到可控水平。 市场预计，日本央行将在周五（当地时间12月18日）跟进加息，经济学家预计，该行将把政策利率上调25个基点至1.5%。",
+      "why": "本轮影响度最高的一档，命中「央行」。",
       "impact": [
-        "技术路线与产业格局：谁先落地，谁就拿到下一轮定价权"
+        "技术路线与产业格局：谁先落地，谁就拿到下一轮定价权",
+        "量化信号：12月、1.5%"
       ],
       "horizon": "中期"
     },
     {
-      "id": "4oCYV2h5IGhh",
-      "title": "‘Why have they cut aid?’ Hungry Yemenis struggle to feed families amid war",
-      "url": "https://www.aljazeera.com/news/2026/12/12/why-have-they-cut-aid-hungry-yemenis-struggle-to-feed-families-amid-war?traffic_source=rss",
-      "source": "半岛电视台",
-      "category": "order",
-      "score": 7.85,
-      "brief": "Renewed fighting, rising food prices, and dwindling humanitarian aid push Yemeni families deeper into hunger.",
-      "why": "本轮影响度最高的一档，命中「war」。",
-      "impact": [
-        "政策与监管口径：合规边界变了，商业模型跟着变"
-      ],
-      "horizon": "短期"
-    },
-    {
-      "id": "TmV3bHkgaWRl",
-      "title": "Newly identified Zanzibar tree hyrax already at risk of extinction",
-      "url": "https://phys.org/news/2026-12-newly-zanzibar-tree-hyrax-extinction.html",
-      "source": "Phys.org",
+      "id": "5YWo5Zu96aaW",
+      "title": "全国首届，8款脑机接口新产品在津发布",
+      "url": "https://www.36kr.com/newsflashes/4110142548821769",
+      "source": "36氪 快讯",
       "category": "frontier",
-      "score": 7.13,
-      "brief": "A new study published in Annales Zoologici Fennici suggests that the Zanzibar tree hyrax is a distinct species rather than a subspecies of the eastern tree hyrax. This small relative of…",
-      "why": "本轮影响度最高的一档，命中「extinction」。",
+      "score": 7.45,
+      "brief": "据天津日报，12月12日，全国首届神经重症脑机接口大会在津召开，来自临床、工程、政策、转化等多领域的力量齐聚一堂，围绕神经重症脑机接口前沿传感与调控、神经重症个性化临床评估与体系建设等课题展开深度交流。 会上，8款面向神经重症诊疗的脑机接口产品集中发布，为意识障碍、重症脑损伤、卒中后功能障碍等患者康复救治带来新方案。",
+      "why": "本轮影响度最高的一档，命中「脑机」。",
       "impact": [
-        "技术路线与产业格局：谁先落地，谁就拿到下一轮定价权"
+        "技术路线与产业格局：谁先落地，谁就拿到下一轮定价权",
+        "量化信号：12月、12日"
       ],
       "horizon": "中期"
     },
     {
-      "id": "6Imv5aW95byA",
-      "title": "良好开局看成效|织密扎牢新就业群体权益保障网",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747555.shtml",
-      "source": "中新网财经",
+      "id": "QlAgd2VhdGhl",
+      "title": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
+      "url": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html",
+      "source": "CNBC",
       "category": "economy",
-      "score": 6.62,
-      "brief": "就业大盘中，新就业群体的分量愈发重要，也是观察民生政策走向的重要窗口。 “十五五”开局之年，社会保障、算法治理、报酬休息、维权调解、公共服务多线协同推进，一张兼顾产业发展活力与劳动者基本权益的保障网络不断织密扎牢。",
-      "why": "影响度靠前，命中「就业」。",
+      "score": 7.36,
+      "brief": "Investors are watching how BP deploys its Iran war windfall, weighing further debt cuts, investment in growth and a potential restart of share buybacks.",
+      "why": "本轮影响度最高的一档，命中「war」。",
       "impact": [
         "资本与就业：资金流向和用工需求会先动"
       ],
@@ -91,26 +94,26 @@ window.SIGNAL_DAILY = {
   ],
   "watch": [
     {
-      "title": "EU agrees 22nd sanctions package against Russia, targeting athletes and shipping",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/eu-agrees-22nd-sanctions-package-against-russia-targeting-athletes-and-shipping"
+      "title": "Bringing war-torn Gaza’s historic Firas Market back to life",
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168987"
     },
     {
-      "title": "联合国警告：苏丹冲突外溢加剧中非地区安全风险",
-      "source": "联合国新闻",
-      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143344"
+      "title": "Disinformation is delaying climate action. How can universities help fight back?",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-disinformation-delaying-climate-action-universities.html"
     },
     {
-      "title": "日本政府强军扩武引各界担忧：“战争的脚步声正在逼近”",
-      "source": "中新网国际",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747329.shtml"
+      "title": "A forgotten part of the female body may hold clues to infertility and cancer",
+      "source": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212075347.htm"
     }
   ],
   "engine": "rules",
   "stats": {
-    "scanned": 1190,
-    "events": 1171,
-    "sources": "94/108",
+    "scanned": 1157,
+    "events": 1136,
+    "sources": "92/108",
     "candidates": 10
   }
 };
