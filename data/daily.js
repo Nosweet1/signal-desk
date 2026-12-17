@@ -1,117 +1,120 @@
 window.SIGNAL_DAILY = {
-  "date": "2026-12-16",
-  "generatedAt": "2026-12-16T10:14:47.203Z",
-  "headline": "主线：outbreak / climate / war｜首条「Israel’s new security m…」",
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T03:20:36.976Z",
+  "headline": "主线：outbreak / 央行 / emissions｜首条「Building planetary resi…」",
   "items": [
     {
-      "id": "SXNyYWVs4oCZ",
-      "title": "Israel’s new security minister vows prison reforms amid scabies outbreak",
-      "url": "https://www.theguardian.com/world/2026/dec/16/israels-new-security-minister-vows-prison-reforms-amid-scabies-outbreak",
-      "source": "Guardian",
-      "category": "order",
-      "score": 9.21,
-      "brief": "Exclusive: Yair Golan to review detention policy after abuse of Palestinians normalised under far-right predecessor Israel’s new security minister has committed to improving conditions in…",
+      "id": "QnVpbGRpbmcg",
+      "title": "Building planetary resilience against disease outbreaks",
+      "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+      "source": "Google Research",
+      "category": "frontier",
+      "score": 8.72,
+      "brief": "该信源未提供摘要，点标题看原文。",
       "why": "本轮影响度最高的一档，命中「outbreak」，来源权威。",
       "impact": [
-        "政策与监管口径：合规边界变了，商业模型跟着变",
+        "技术路线与产业格局：谁先落地，谁就拿到下一轮定价权",
         "一手来源，可信度高，可直接引用"
       ],
-      "horizon": "短期"
+      "horizon": "中期"
     },
     {
-      "id": "VHJ1bXDigJlz",
-      "title": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
-      "url": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
-      "source": "CNBC",
-      "category": "economy",
-      "score": 8.37,
-      "brief": "The G20’s Doral Declaration prioritizes growth and energy security, uses Trump’s term for AI and omits climate change and the war in Ukraine.",
-      "why": "本轮影响度最高的一档，命中「climate、war」。",
-      "impact": [
-        "资本与就业：资金流向和用工需求会先动"
-      ],
-      "horizon": "短期"
-    },
-    {
-      "id": "5Lit5Zu955Sf",
-      "title": "中国生物制造产业总规模突破1.25万亿元",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749877.shtml",
-      "source": "中新网财经",
-      "category": "economy",
-      "score": 7.89,
-      "brief": "记者16日从中国工信部获悉，中国生物制造产业规模近年来持续发展壮大，截至目前，全国生物制造产业总规模突破1.25万亿元(人民币，下同)。 记者今天从工业和信息化部了解到，我国生物制造发展环境不断优化，产业规模持续壮大，截至目前，全国生物制造产业总规模突破1.25万亿元，我国生物制造产业不断取得新成就。",
-      "why": "本轮影响度最高的一档，2 家媒体同时报道，命中「突破」。",
-      "impact": [
-        "资本与就业：资金流向和用工需求会先动",
-        "量化信号：1.25万、16日"
-      ],
-      "horizon": "短期"
-    },
-    {
-      "id": "UnVzc2lhbiBz",
-      "title": "Russian strikes on Kyiv kill seven, largest prisoner exchange of war underway",
-      "url": "https://www.france24.com/en/video/20261216-russian-strikes-on-kyiv-kill-seven-largest-prisoner-exchange-of-war-underway",
-      "source": "France 24",
+      "id": "MTLmnIgxN-aX",
+      "title": "12月17日央行开展2625亿元隔夜逆回购操作",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750135.shtml",
+      "source": "中新网",
       "category": "order",
-      "score": 7.87,
-      "brief": "Russian missile strikes killed at least seven people in Ukraine's capital on Tuesday night and knocked out some of Kyiv's heating, the city's mayor said, as temperatures dropped below zero…",
-      "why": "本轮影响度最高的一档，命中「war」。",
+      "score": 8.48,
+      "brief": "据中国人民银行网站消息，2026年12月17日中国人民银行以固定利率、数量招标方式开展了2625亿元隔夜逆回购操作，全额满足了一级交易商需求。",
+      "why": "本轮影响度最高的一档，命中「央行」。",
       "impact": [
-        "政策与监管口径：合规边界变了，商业模型跟着变"
+        "政策与监管口径：合规边界变了，商业模型跟着变",
+        "量化信号：12月、17日"
       ],
       "horizon": "短期"
     },
     {
-      "id": "T3Bpbmlvbjog",
-      "title": "Opinion: Pennsylvania is at the center of the measles outbreak. Here’s how we’re fighting it",
-      "url": "https://www.statnews.com/2026/12/16/pennsylvania-measles-outbreak-vaccination-public-health-trust-debra-bogen/?utm_campaign=rss",
-      "source": "STAT News",
+      "id": "QUkgY291bGQg",
+      "title": "AI could increase global emissions by 11% by 2040, study finds",
+      "url": "https://phys.org/news/2026-12-ai-global-emissions.html",
+      "source": "Phys.org",
+      "category": "frontier",
+      "score": 8.43,
+      "brief": "Artificial intelligence could increase cumulative global carbon dioxide emissions by 11% by 2040 or help reduce them by 1.4%, depending on how the technology develops and the policies that…",
+      "why": "本轮影响度最高的一档，命中「emissions、study」。",
+      "impact": [
+        "技术路线与产业格局：谁先落地，谁就拿到下一轮定价权",
+        "量化信号：1.4%、11%"
+      ],
+      "horizon": "中期"
+    },
+    {
+      "id": "5Lul5Yab54Ku",
+      "title": "以军炮击联合国驻地致4死 叙利亚谴责局势升级",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750132.shtml",
+      "source": "中新网国际",
+      "category": "order",
+      "score": 8.34,
+      "brief": "综合消息：当地时间16日，以色列炮兵击中叙利亚南部的一处联合国设施，造成4名联合国人员死亡。 以色列称此次袭击系意外事件，而叙利亚则将其定性为危险的局势升级。",
+      "why": "本轮影响度最高的一档，命中「联合国」。",
+      "impact": [
+        "政策与监管口径：合规边界变了，商业模型跟着变",
+        "量化信号：12月、17日"
+      ],
+      "horizon": "短期"
+    },
+    {
+      "id": "Q2xpbWF0ZSBj",
+      "title": "Climate change will drive ‘catastrophic’ mass coral bleaching over next six months",
+      "url": "https://www.carbonbrief.org/climate-change-will-drive-catastrophic-mass-coral-bleaching-over-next-six-months",
+      "source": "Carbon Brief",
       "category": "survival",
-      "score": 7.8,
-      "brief": "“Getting the MMR vaccine is far safer than getting measles,” writes Debra Bogen, Pennsylvania’s secretary of health.",
-      "why": "本轮影响度最高的一档，命中「outbreak」。",
+      "score": 8.25,
+      "brief": "该信源未提供摘要，点标题看原文。",
+      "why": "本轮影响度最高的一档，命中「climate」。",
       "impact": [
         "公共健康与资源约束：影响的是成本曲线和监管强度"
       ],
       "horizon": "长期"
     },
     {
-      "id": "U3R1ZHkgcmV2",
-      "title": "Study reveals how increasing temperatures impact male fertility",
-      "url": "https://phys.org/news/2026-12-reveals-temperatures-impact-male-fertility.html",
-      "source": "Phys.org",
-      "category": "frontier",
-      "score": 7.78,
-      "brief": "New research shows how male and female reproductive systems respond differently to rising temperatures—with females better able to protect their DNA, while males are more vulnerable to…",
-      "why": "本轮影响度最高的一档，命中「fertility、study」。",
+      "id": "54m55pyX5pmu",
+      "title": "特朗普G20表态“愿向中国出口更多芯片”，背后是美国内部另一场更复杂的冲突",
+      "url": "https://www.huxiu.com/article/4914204.html",
+      "source": "虎嗅",
+      "category": "economy",
+      "score": 8.14,
+      "brief": "就在这场调查展开之际，美国国会研究处（Congressional Research Service，CRS）于12月2日更新了一份长达数十页的报告《美国对华出口管制：先进半导体》。",
+      "why": "本轮影响度最高的一档，命中「冲突、芯片」。",
       "impact": [
-        "技术路线与产业格局：谁先落地，谁就拿到下一轮定价权"
+        "资本与就业：资金流向和用工需求会先动",
+        "量化信号：12月、3日"
       ],
-      "horizon": "中期"
+      "horizon": "短期"
     }
   ],
   "watch": [
     {
-      "title": "12月16日央行开展535亿元隔夜逆回购操作",
-      "source": "中新网",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749451.shtml"
+      "title": "以色列军方袭击戈兰高地联合国阵地，两名尼泊尔维和人员遇难",
+      "source": "联合国新闻",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143373"
     },
     {
-      "title": "法国卫生部门预警年末假期期间病毒感染叠加风险",
+      "title": "联合国：持久和平需要政治领导、全社会参与和国际合作",
+      "source": "联合国新闻",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143371"
+    },
+    {
+      "title": "以军承认“意外”击中联合国哨所致人员伤亡 古特雷斯发声",
       "source": "中新网国际",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749486.shtml"
-    },
-    {
-      "title": "Commission adopts first list of non-OECD countries that can receive certain non-hazardous waste from the EU under Waste Shipment Regulation",
-      "source": "欧盟委员会",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2848"
+      "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750075.shtml"
     }
   ],
   "engine": "rules",
   "stats": {
-    "scanned": 1165,
-    "events": 1148,
-    "sources": "96/108",
+    "scanned": 1158,
+    "events": 1144,
+    "sources": "95/108",
     "candidates": 10
   }
 };
