@@ -1,75 +1,60 @@
 window.SIGNAL_DAILY = {
-  "date": "2026-12-20",
-  "generatedAt": "2026-12-20T02:01:06.861Z",
-  "headline": "主线：疫苗 / 战争 / 芯片｜首条「财新闻｜免费的HPV疫苗靠谱吗？二价、四价、九…」",
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T02:17:14.748Z",
+  "headline": "主线：央行 / 疫苗 / war｜首条「12月21日央行开展3960亿元隔夜逆回购操作」",
   "items": [
     {
-      "id": "6LSi5paw6Ze7",
-      "title": "财新闻｜免费的HPV疫苗靠谱吗？二价、四价、九价怎么选？专家解答",
-      "url": "https://mini.caixin.com/2026-12-20/102517320.html",
+      "id": "MTLmnIgyMeaX",
+      "title": "12月21日央行开展3960亿元隔夜逆回购操作",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752205.shtml",
+      "source": "中新网财经",
+      "category": "economy",
+      "score": 10.79,
+      "brief": "据中国人民银行网站消息，2026年12月21日中国人民银行以固定利率、数量招标方式开展了3960亿元隔夜逆回购操作，全额满足了一级交易商需求。 36氪获悉，央行12月21日公开市场开展3960亿元隔夜逆回购操作，操作利率1.25%。",
+      "why": "本轮影响度最高的一档，2 家媒体同时报道，命中「央行」。",
+      "impact": [
+        "资本与就业：资金流向和用工需求会先动",
+        "量化信号：12月、21日"
+      ],
+      "horizon": "短期"
+    },
+    {
+      "id": "6Kej6I2v772c",
+      "title": "解药｜Moderna暴涨：肿瘤疫苗跨癌种防复发潜力如何？",
+      "url": "https://www.caixin.com/2026-12-21/102517377.html",
       "source": "财新",
       "category": "economy",
-      "score": 8.73,
-      "brief": "2026年中国篮球名人堂，入选名单揭晓 医生正在进行HPV疫苗接种工作。 专家解答 2025年11月，国家将HPV疫苗纳入免疫规划，为适龄女孩免费接种二价HPV疫苗。",
+      "score": 9.5,
+      "brief": "在黑色素瘤辅助治疗方向获得临床III期验证后，这类治疗性个体化mRNA（信使核糖核酸）疫苗在更多癌种治疗中潜力如何，成为关键问题。",
       "why": "本轮影响度最高的一档，命中「疫苗」。",
       "impact": [
         "资本与就业：资金流向和用工需求会先动",
-        "量化信号：2026年、2025年"
+        "量化信号：12月、17日"
       ],
       "horizon": "短期"
-    },
-    {
-      "id": "6Iqv54mH5oiY",
-      "title": "芯片战争：信息革命基石",
-      "url": "https://www.huxiu.com/article/4915003.html",
-      "source": "虎嗅",
-      "category": "economy",
-      "score": 8.01,
-      "brief": "1945年大型计算机ENIAC由1.8万个真空管构成，每个真空管寿命2天，因此需要经常更换。 设计是其一，制造则是其二，1955年William Shockley在旧金山创立了肖克利半导体公司，当时ATT（贝尔实验室母公司）已经开始对外授权晶体管，授权价是2.5万美元。",
-      "why": "本轮影响度最高的一档，命中「战争、芯片」。",
-      "impact": [
-        "资本与就业：资金流向和用工需求会先动",
-        "量化信号：1940年、1945年"
-      ],
-      "horizon": "短期"
-    },
-    {
-      "id": "V2FsZXMnIGxv",
-      "title": "Wales' longest drought in 20 years comes to an end",
-      "url": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC 科学",
-      "category": "survival",
-      "score": 7.66,
-      "brief": "Parts of the country were under drought status for a total of 148 days.",
-      "why": "本轮影响度最高的一档，命中「drought」，来源权威。",
-      "impact": [
-        "公共健康与资源约束：影响的是成本曲线和监管强度",
-        "一手来源，可信度高，可直接引用"
-      ],
-      "horizon": "长期"
     },
     {
       "id": "SXJhbiB3YXIg",
-      "title": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
+      "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
       "source": "半岛电视台",
       "category": "order",
-      "score": 7.62,
-      "brief": "Warning comes as Syria and Nepal demand accountability for an Israeli strike that killed four Nepali peacekeepers.",
-      "why": "本轮影响度最高的一档，命中「war」。",
+      "score": 8.05,
+      "brief": "Top diplomat's comments come as Iranian forces said two more tankers had hit mines and caught fire in Hormuz Strait.",
+      "why": "本轮影响度最高的一档，命中「war、sanction」。",
       "impact": [
         "政策与监管口径：合规边界变了，商业模型跟着变"
       ],
       "horizon": "短期"
     },
     {
-      "id": "UmF2aW5nIGlu",
-      "title": "Raving in the face of war: Inside Ukraine’s wartime techno scene",
-      "url": "https://www.france24.com/en/video/20261219-raving-in-the-face-of-war-inside-ukraine-s-wartime-techno-scene",
-      "source": "France 24",
+      "id": "SmVydXNhbGVt",
+      "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
+      "source": "半岛电视台",
       "category": "order",
-      "score": 7.48,
-      "brief": "In wartime Ukraine, the dance floor has become a place of resistance. From Kyiv to Kharkiv, despite air raids, blackouts and curfews, civilians and soldiers are finding refuge in techno…",
+      "score": 7.18,
+      "brief": "Jerusalem's Latin Patriarch Cardinal Pizzaballa led Gaza's pre-Christmas Mass.",
       "why": "本轮影响度最高的一档，命中「war」。",
       "impact": [
         "政策与监管口径：合规边界变了，商业模型跟着变"
@@ -77,42 +62,56 @@ window.SIGNAL_DAILY = {
       "horizon": "短期"
     },
     {
-      "id": "Q2xlYW5lciBz",
-      "title": "Cleaner shipping fuels could be warming the planet more than previously thought",
-      "url": "https://phys.org/news/2026-12-cleaner-shipping-fuels-planet-previously.html",
+      "id": "TWFyaW5lIGlu",
+      "title": "Marine invertebrates offer clues to fertility and aging",
+      "url": "https://phys.org/news/2026-12-marine-invertebrates-clues-fertility-aging.html",
       "source": "Phys.org",
       "category": "frontier",
-      "score": 6.92,
-      "brief": "In 2020, the International Maritime Organization (IMO) brought in new rules that cut the sulfur content of ship fuels, reducing sulfur dioxide emissions from shipping by roughly 80%. While…",
-      "why": "影响度靠前，命中「warming」。",
+      "score": 7.08,
+      "brief": "At first glance, you might be surprised—maybe even offended—to learn that you share close to 75% of your genes with a marine invertebrate called Botryllus. After all, it is a spineless…",
+      "why": "本轮影响度最高的一档，命中「fertility」。",
       "impact": [
         "技术路线与产业格局：谁先落地，谁就拿到下一轮定价权",
-        "量化信号：80%"
+        "量化信号：75%"
+      ],
+      "horizon": "中期"
+    },
+    {
+      "id": "U2Vjb25kIGRl",
+      "title": "Second delay for global climate framework for shipping",
+      "url": "https://phys.org/news/2026-12-delay-global-climate-framework-shipping.html",
+      "source": "Phys.org",
+      "category": "frontier",
+      "score": 6.75,
+      "brief": "The shipping industry is still waiting on a new global climate framework. This is the second postponement, as member states of the International Maritime Organization (IMO) have yet again…",
+      "why": "影响度靠前，命中「climate」。",
+      "impact": [
+        "技术路线与产业格局：谁先落地，谁就拿到下一轮定价权"
       ],
       "horizon": "中期"
     }
   ],
   "watch": [
     {
-      "title": "War in Gaza: Displaced families face flooding and risk of disease",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/displaced-families-face-flooding-and-risk-of-disease-in-gaza"
+      "title": "Australia Is Already in a ‘Mild Recession,’ AMP’s Mousina Says",
+      "source": "彭博社 市场",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/australia-is-already-in-a-mild-recession-amp-s-mousina-says"
     },
     {
-      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss"
+      "title": "奔着AGI去的“大Bench理论”，卷出了一批“衡水模型”",
+      "source": "虎嗅",
+      "url": "https://www.huxiu.com/article/4915181.html"
     },
     {
-      "title": "Foreign fighters in the Russia-Ukraine war: Colombian soldiers train in Ukraine",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/foreign-fighters-in-the-russia-ukraine-war-colombian-soldiers-train-in-ukraine"
+      "title": "龙头恒瑞医药下挫，癌症疫苗、小核酸等赛道活跃｜医药股周报",
+      "source": "财新",
+      "url": "https://www.caixin.com/2026-12-20/102517362.html"
     }
   ],
   "engine": "rules",
   "stats": {
-    "scanned": 1207,
-    "events": 1191,
+    "scanned": 1173,
+    "events": 1150,
     "sources": "94/108",
     "candidates": 10
   }
