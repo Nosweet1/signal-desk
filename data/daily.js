@@ -1,120 +1,118 @@
 window.SIGNAL_DAILY = {
-  "date": "2026-12-29",
-  "generatedAt": "2026-12-29T04:42:25.060Z",
-  "headline": "主线：央行 / war / 脑机｜首条「12月29日央行开展1030亿元隔夜逆回购操作」",
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T03:34:47.675Z",
+  "headline": "主线：安理会 / 联合国 / climate｜首条「金正恩回应美国攻击古巴事态 美在安理会为对古动…」",
   "items": [
     {
-      "id": "MTLmnIgyOeaX",
-      "title": "12月29日央行开展1030亿元隔夜逆回购操作",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756386.shtml",
-      "source": "中新网财经",
+      "id": "6YeR5q2j5oGp",
+      "title": "金正恩回应美国攻击古巴事态 美在安理会为对古动武辩护",
+      "url": "https://international.caixin.com/2026-12-30/102520378.html",
+      "source": "财新",
       "category": "economy",
-      "score": 9.14,
-      "brief": "据中国人民银行网站消息，2026年12月29日中国人民银行以固定利率、数量招标方式开展了1030亿元隔夜逆回购操作，全额满足了一级交易商需求。",
-      "why": "本轮影响度最高的一档，命中「央行」。",
+      "score": 9.85,
+      "brief": "虽然严词批判美国对古攻击，但金正恩也说，如果美国尊重朝鲜的核地位并撤销对朝敌视政策，我们也没有理由不能同美国友好相处 【财新网】 针对美国特朗普政府在12月28日以所谓“精准打击”方式，袭击古巴哈瓦那港口的军事工业设施事件，朝朝鲜劳动党总书记、朝鲜国务委员会委员长金正恩12月29日在朝鲜最高人民会议做出回应。",
+      "why": "本轮影响度最高的一档，命中「安理会」。",
       "impact": [
         "资本与就业：资金流向和用工需求会先动",
-        "量化信号：12月、29日"
+        "量化信号：12月、2027年"
       ],
       "horizon": "短期"
     },
     {
-      "id": "V2l0bmVzc2Vz",
-      "title": "Witnesses describe ‘war zone-like’ moment jetski ploughed into swimmers at Melbourne beach, killing two",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
-      "source": "Guardian",
-      "category": "order",
-      "score": 8.49,
-      "brief": "Walid Akoumi, 66, and a 16-year-old Melton West girl were struck and killed by a jetski at Altona beach on Monday Get our breaking news email , free app or daily news podcast Witnesses have…",
-      "why": "本轮影响度最高的一档，命中「war」，来源权威。",
-      "impact": [
-        "政策与监管口径：合规边界变了，商业模型跟着变",
-        "一手来源，可信度高，可直接引用"
-      ],
-      "horizon": "短期"
-    },
-    {
-      "id": "5rmW5YyX5Ye6",
-      "title": "湖北出台措施打造国家脑机接口医工交叉转化枢纽",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756496.shtml",
-      "source": "中新网财经",
+      "id": "44CQ5biC5Zy6",
+      "title": "【市场动态】美国空袭古巴在联合国遭广泛批评 特朗普进一步陷入孤立",
+      "url": "https://database.caixin.com/2026-12-30/102520384.html",
+      "source": "财新",
       "category": "economy",
-      "score": 8.45,
-      "brief": "记者29日从湖北省科技厅获悉，湖北省委科技委员会近日正式印发《湖北省加快推动脑机接口创新发展行动计划(2026—2030年)》和《湖北省推动脑机接口创新发展政策措施(2026年版)》。 以医工交叉转化为核心特色，系统部署脑机接口技术创新与产业发展，提出力争到2030年全省脑机接口产业综合实力进入全国前列。",
-      "why": "本轮影响度最高的一档，命中「脑机」。",
+      "score": 8.75,
+      "brief": "31个发言国家中支持美国的寥寥无几，这使特朗普在与西半球国家领导人会晤前的数小时陷入进一步孤立",
+      "why": "本轮影响度最高的一档，命中「联合国」。",
       "impact": [
-        "资本与就业：资金流向和用工需求会先动",
-        "量化信号：2030年、29日"
+        "资本与就业：资金流向和用工需求会先动"
       ],
       "horizon": "短期"
     },
     {
-      "id": "QWxiYW5lc2Ug",
-      "title": "Albanese says Australia doesn’t support Donald Trump’s strikes on Cuba: ‘We do not want to see another war’",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says",
-      "source": "Guardian",
-      "category": "order",
-      "score": 7.71,
-      "brief": "PM refuses to ‘condemn’ US military attack on Havana shipyard but says ‘we don’t want to see the consequences of war that have an impact right around the world’ Get our breaking news email …",
-      "why": "本轮影响度最高的一档，命中「war」，来源权威。",
-      "impact": [
-        "政策与监管口径：合规边界变了，商业模型跟着变",
-        "一手来源，可信度高，可直接引用"
-      ],
-      "horizon": "短期"
-    },
-    {
-      "id": "QW50YXJjdGlj",
-      "title": "Antarctic air bubbles reveal a 500-year lag between temperature and CO₂ peaks during past warmings",
-      "url": "https://phys.org/news/2026-12-antarctic-air-reveal-year-lag.html",
+      "id": "Q2xpbWF0ZSB3",
+      "title": "Climate warming reshapes soil organic carbon composition, global study finds",
+      "url": "https://phys.org/news/2026-12-climate-reshapes-soil-carbon-composition.html",
       "source": "Phys.org",
       "category": "frontier",
-      "score": 6.7,
-      "brief": "During the major deglaciations of the past, roughly 500 years elapsed between the peak temperature in Antarctica and the peak in atmospheric CO₂ concentration. Without calling into question…",
-      "why": "影响度靠前，命中「warming」。",
+      "score": 8.73,
+      "brief": "Climate warming can alter the composition of soil organic carbon (SOC), even when changes in total SOC stocks remain relatively small, according to a global synthesis of field warming…",
+      "why": "本轮影响度最高的一档，命中「climate、warming」。",
       "impact": [
         "技术路线与产业格局：谁先落地，谁就拿到下一轮定价权"
       ],
       "horizon": "中期"
     },
     {
-      "id": "MzYw6aaW5qyh",
-      "title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973729&idx=4&sn=58164de6fcb330533876f2ef44258e94",
-      "source": "公众号 量子位",
-      "category": "frontier",
-      "score": 5.71,
-      "brief": "对该平台程序、数据库和任务记录的分析显示，平台内置22万余条漏洞记录和近1.2万条漏洞利用样本，可根据输入目标自动完成扫描、漏洞尝试、权限验证和报告生成。 平台任务列表显示，已有100多个攻击任务，目标涉及700多个企业域名，攻击者正在同时推进多家企业的“打金”行动。",
-      "why": "影响度靠前，命中「AI安全、首次」。",
+      "id": "MTLmnIgzMOaX",
+      "title": "12月30日央行开展2115亿元隔夜逆回购操作",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757016.shtml",
+      "source": "中新网",
+      "category": "order",
+      "score": 8.37,
+      "brief": "据中国人民银行网站消息，2026年12月30日中国人民银行以固定利率、数量招标方式开展了2115亿元隔夜逆回购操作，全额满足了一级交易商需求。",
+      "why": "本轮影响度最高的一档，命中「央行」。",
       "impact": [
-        "技术路线与产业格局：谁先落地，谁就拿到下一轮定价权",
-        "量化信号：1.2万、22万"
+        "政策与监管口径：合规边界变了，商业模型跟着变",
+        "量化信号：12月、30日"
+      ],
+      "horizon": "短期"
+    },
+    {
+      "id": "6Iux5rOV5Zyo",
+      "title": "英法在安理会反对美国打击古巴 外媒：凸显跨大西洋同盟裂痕",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-30/10756980.shtml",
+      "source": "中新网国际",
+      "category": "order",
+      "score": 8.03,
+      "brief": "据路透社报道，当地时间29日，联合国安理会就古巴局势举行紧急会议，英国、法国在内的多国代表谴责或反对美国此次军事行动。",
+      "why": "本轮影响度最高的一档，命中「安理会」。",
+      "impact": [
+        "政策与监管口径：合规边界变了，商业模型跟着变",
+        "量化信号：12月、30日"
+      ],
+      "horizon": "短期"
+    },
+    {
+      "id": "QSBwdWxzZSBv",
+      "title": "A pulse of light reverses electron spin alignment without relying on a magnetic field",
+      "url": "https://phys.org/news/2026-12-pulse-reverses-electron-alignment-magnetic.html",
+      "source": "Phys.org",
+      "category": "frontier",
+      "score": 7.46,
+      "brief": "A research team at the University of Regensburg has discovered how light can be used to selectively turn magnetic properties on and off in a material that is otherwise nonmagnetic. The…",
+      "why": "本轮影响度最高的一档，命中「alignment」。",
+      "impact": [
+        "技术路线与产业格局：谁先落地，谁就拿到下一轮定价权"
       ],
       "horizon": "中期"
     }
   ],
   "watch": [
     {
-      "title": "Cuban President Warns of Being Dragged Into War",
-      "source": "彭博社 市场",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-29/cuban-president-warns-of-being-dragged-into-war-video"
+      "title": "The chip war has entered a dangerous new phase",
+      "source": "经济学人",
+      "url": "https://www.economist.com/business/2026/12/29/the-chip-war-has-entered-a-dangerous-new-phase"
     },
     {
-      "title": "A股开盘：三大指数集体高开，超2300只个股飘红",
+      "title": "2027年1月1日起实施！组合驾驶辅助系统首项强制性国家标准将实施",
       "source": "中新网财经",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756393.shtml"
+      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757102.shtml"
     },
     {
-      "title": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html"
+      "title": "中方在安理会强烈谴责美国军事打击古巴",
+      "source": "中新网国际",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-30/10756956.shtml"
     }
   ],
   "engine": "rules",
   "stats": {
-    "scanned": 963,
-    "events": 951,
-    "sources": "87/108",
+    "scanned": 960,
+    "events": 938,
+    "sources": "94/108",
     "candidates": 10
   }
 };
